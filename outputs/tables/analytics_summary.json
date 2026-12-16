@@ -1,0 +1,5279 @@
+{
+  "funnel": {
+    "overall": {
+      "users_signup": 100000,
+      "users_activated": 57654,
+      "users_core_action": 40835,
+      "users_upgraded": 12607,
+      "total_mrr_usd": 1186303.0,
+      "total_arr_usd": 14235636.0,
+      "arpu_mrr_usd": 94.1,
+      "signup_to_act_rate": 0.5765,
+      "act_to_core_rate": 0.7083,
+      "core_to_upg_rate": 0.3087,
+      "overall_signup_to_upg_rate": 0.1261,
+      "dropoff_signup_to_act": 42346,
+      "dropoff_act_to_core": 16819,
+      "dropoff_core_to_upg": 28228
+    },
+    "by_platform": [
+      {
+        "platform": "web_desktop",
+        "users_signup": 50416,
+        "users_activated": 36796,
+        "users_core_action": 27430,
+        "users_upgraded": 8929,
+        "total_mrr_usd": 853881.0,
+        "signup_to_act": 0.7298,
+        "act_to_core": 0.7455,
+        "core_to_upg": 0.3255,
+        "overall_conv": 0.1771
+      },
+      {
+        "platform": "mobile_web",
+        "users_signup": 24593,
+        "users_activated": 7890,
+        "users_core_action": 4480,
+        "users_upgraded": 968,
+        "total_mrr_usd": 88942.0,
+        "signup_to_act": 0.3208,
+        "act_to_core": 0.5678,
+        "core_to_upg": 0.2161,
+        "overall_conv": 0.0394
+      },
+      {
+        "platform": "ios_app",
+        "users_signup": 13587,
+        "users_activated": 8015,
+        "users_core_action": 5539,
+        "users_upgraded": 1673,
+        "total_mrr_usd": 149137.0,
+        "signup_to_act": 0.5899,
+        "act_to_core": 0.6911,
+        "core_to_upg": 0.302,
+        "overall_conv": 0.1231
+      },
+      {
+        "platform": "android_app",
+        "users_signup": 11404,
+        "users_activated": 4953,
+        "users_core_action": 3386,
+        "users_upgraded": 1037,
+        "total_mrr_usd": 94343.0,
+        "signup_to_act": 0.4343,
+        "act_to_core": 0.6836,
+        "core_to_upg": 0.3063,
+        "overall_conv": 0.0909
+      }
+    ],
+    "by_channel": [
+      {
+        "channel": "organic_search",
+        "users_signup": 28613,
+        "users_activated": 17933,
+        "users_core_action": 12975,
+        "users_upgraded": 3919,
+        "total_mrr_usd": 355071.0,
+        "signup_to_act": 0.6267,
+        "act_to_core": 0.7235,
+        "core_to_upg": 0.302,
+        "overall_conv": 0.137
+      },
+      {
+        "channel": "social_ads",
+        "users_signup": 26624,
+        "users_activated": 11000,
+        "users_core_action": 7278,
+        "users_upgraded": 1803,
+        "total_mrr_usd": 131687.0,
+        "signup_to_act": 0.4132,
+        "act_to_core": 0.6616,
+        "core_to_upg": 0.2477,
+        "overall_conv": 0.0677
+      },
+      {
+        "channel": "paid_search",
+        "users_signup": 21996,
+        "users_activated": 13461,
+        "users_core_action": 9601,
+        "users_upgraded": 2947,
+        "total_mrr_usd": 288523.0,
+        "signup_to_act": 0.612,
+        "act_to_core": 0.7132,
+        "core_to_upg": 0.3069,
+        "overall_conv": 0.134
+      },
+      {
+        "channel": "referral",
+        "users_signup": 13791,
+        "users_activated": 9437,
+        "users_core_action": 6745,
+        "users_upgraded": 2476,
+        "total_mrr_usd": 250364.0,
+        "signup_to_act": 0.6843,
+        "act_to_core": 0.7147,
+        "core_to_upg": 0.3671,
+        "overall_conv": 0.1795
+      },
+      {
+        "channel": "partner_launch",
+        "users_signup": 8976,
+        "users_activated": 5823,
+        "users_core_action": 4236,
+        "users_upgraded": 1462,
+        "total_mrr_usd": 160658.0,
+        "signup_to_act": 0.6487,
+        "act_to_core": 0.7275,
+        "core_to_upg": 0.3451,
+        "overall_conv": 0.1629
+      }
+    ],
+    "platform_activation_vs_desktop": {
+      "mobile_web": {
+        "p1": 0.3208229984141829,
+        "p2": 0.7298476674071723,
+        "abs_diff": -0.40902466899298945,
+        "ci_low": -0.41602888174170605,
+        "ci_high": -0.40202045624427285,
+        "rel_lift": -0.5604247122499879,
+        "risk_ratio": 0.4395752877500121,
+        "z_stat": -107.15792957678522,
+        "p_value": 0.0
+      },
+      "android_app": {
+        "p1": 0.4343212907751666,
+        "p2": 0.7298476674071723,
+        "abs_diff": -0.2955263766320057,
+        "ci_low": -0.3054149211029101,
+        "ci_high": -0.28563783216110133,
+        "rel_lift": -0.4049151485019893,
+        "risk_ratio": 0.5950848514980107,
+        "z_stat": -60.86477241833231,
+        "p_value": 0.0
+      },
+      "ios_app": {
+        "p1": 0.5899021123132406,
+        "p2": 0.7298476674071723,
+        "abs_diff": -0.1399455550939317,
+        "ci_low": -0.14907905913116057,
+        "ci_high": -0.13081205105670282,
+        "rel_lift": -0.19174625246264976,
+        "risk_ratio": 0.8082537475373502,
+        "z_stat": -31.597507085644505,
+        "p_value": 3.9949843714691186e-219
+      }
+    },
+    "cube": [
+      {
+        "cohort_week": "2026-08-03",
+        "channel": "organic_search",
+        "platform": "android_app",
+        "users_signup": 186,
+        "users_activated": 91,
+        "users_core_action": 61,
+        "users_upgraded": 19,
+        "total_mrr_usd": 1761.0
+      },
+      {
+        "cohort_week": "2026-08-03",
+        "channel": "organic_search",
+        "platform": "ios_app",
+        "users_signup": 271,
+        "users_activated": 174,
+        "users_core_action": 115,
+        "users_upgraded": 42,
+        "total_mrr_usd": 3808.0
+      },
+      {
+        "cohort_week": "2026-08-03",
+        "channel": "organic_search",
+        "platform": "mobile_web",
+        "users_signup": 340,
+        "users_activated": 108,
+        "users_core_action": 62,
+        "users_upgraded": 12,
+        "total_mrr_usd": 1438.0
+      },
+      {
+        "cohort_week": "2026-08-03",
+        "channel": "organic_search",
+        "platform": "web_desktop",
+        "users_signup": 1395,
+        "users_activated": 978,
+        "users_core_action": 740,
+        "users_upgraded": 237,
+        "total_mrr_usd": 19323.0
+      },
+      {
+        "cohort_week": "2026-08-03",
+        "channel": "paid_search",
+        "platform": "android_app",
+        "users_signup": 164,
+        "users_activated": 71,
+        "users_core_action": 41,
+        "users_upgraded": 12,
+        "total_mrr_usd": 1358.0
+      },
+      {
+        "cohort_week": "2026-08-03",
+        "channel": "paid_search",
+        "platform": "ios_app",
+        "users_signup": 187,
+        "users_activated": 112,
+        "users_core_action": 67,
+        "users_upgraded": 21,
+        "total_mrr_usd": 2119.0
+      },
+      {
+        "cohort_week": "2026-08-03",
+        "channel": "paid_search",
+        "platform": "mobile_web",
+        "users_signup": 337,
+        "users_activated": 130,
+        "users_core_action": 82,
+        "users_upgraded": 18,
+        "total_mrr_usd": 1672.0
+      },
+      {
+        "cohort_week": "2026-08-03",
+        "channel": "paid_search",
+        "platform": "web_desktop",
+        "users_signup": 981,
+        "users_activated": 723,
+        "users_core_action": 535,
+        "users_upgraded": 183,
+        "total_mrr_usd": 19327.0
+      },
+      {
+        "cohort_week": "2026-08-03",
+        "channel": "partner_launch",
+        "platform": "android_app",
+        "users_signup": 32,
+        "users_activated": 16,
+        "users_core_action": 15,
+        "users_upgraded": 4,
+        "total_mrr_usd": 626.0
+      },
+      {
+        "cohort_week": "2026-08-03",
+        "channel": "partner_launch",
+        "platform": "ios_app",
+        "users_signup": 64,
+        "users_activated": 30,
+        "users_core_action": 20,
+        "users_upgraded": 6,
+        "total_mrr_usd": 684.0
+      },
+      {
+        "cohort_week": "2026-08-03",
+        "channel": "partner_launch",
+        "platform": "mobile_web",
+        "users_signup": 71,
+        "users_activated": 23,
+        "users_core_action": 12,
+        "users_upgraded": 3,
+        "total_mrr_usd": 297.0
+      },
+      {
+        "cohort_week": "2026-08-03",
+        "channel": "partner_launch",
+        "platform": "web_desktop",
+        "users_signup": 492,
+        "users_activated": 380,
+        "users_core_action": 280,
+        "users_upgraded": 108,
+        "total_mrr_usd": 12652.0
+      },
+      {
+        "cohort_week": "2026-08-03",
+        "channel": "referral",
+        "platform": "android_app",
+        "users_signup": 105,
+        "users_activated": 62,
+        "users_core_action": 41,
+        "users_upgraded": 12,
+        "total_mrr_usd": 778.0
+      },
+      {
+        "cohort_week": "2026-08-03",
+        "channel": "referral",
+        "platform": "ios_app",
+        "users_signup": 177,
+        "users_activated": 116,
+        "users_core_action": 90,
+        "users_upgraded": 29,
+        "total_mrr_usd": 3071.0
+      },
+      {
+        "cohort_week": "2026-08-03",
+        "channel": "referral",
+        "platform": "mobile_web",
+        "users_signup": 177,
+        "users_activated": 72,
+        "users_core_action": 46,
+        "users_upgraded": 13,
+        "total_mrr_usd": 1317.0
+      },
+      {
+        "cohort_week": "2026-08-03",
+        "channel": "referral",
+        "platform": "web_desktop",
+        "users_signup": 613,
+        "users_activated": 471,
+        "users_core_action": 352,
+        "users_upgraded": 130,
+        "total_mrr_usd": 14000.0
+      },
+      {
+        "cohort_week": "2026-08-03",
+        "channel": "social_ads",
+        "platform": "android_app",
+        "users_signup": 206,
+        "users_activated": 84,
+        "users_core_action": 57,
+        "users_upgraded": 15,
+        "total_mrr_usd": 1445.0
+      },
+      {
+        "cohort_week": "2026-08-03",
+        "channel": "social_ads",
+        "platform": "ios_app",
+        "users_signup": 162,
+        "users_activated": 75,
+        "users_core_action": 45,
+        "users_upgraded": 12,
+        "total_mrr_usd": 638.0
+      },
+      {
+        "cohort_week": "2026-08-03",
+        "channel": "social_ads",
+        "platform": "mobile_web",
+        "users_signup": 460,
+        "users_activated": 109,
+        "users_core_action": 55,
+        "users_upgraded": 15,
+        "total_mrr_usd": 795.0
+      },
+      {
+        "cohort_week": "2026-08-03",
+        "channel": "social_ads",
+        "platform": "web_desktop",
+        "users_signup": 221,
+        "users_activated": 162,
+        "users_core_action": 124,
+        "users_upgraded": 35,
+        "total_mrr_usd": 2735.0
+      },
+      {
+        "cohort_week": "2026-08-10",
+        "channel": "organic_search",
+        "platform": "android_app",
+        "users_signup": 176,
+        "users_activated": 81,
+        "users_core_action": 57,
+        "users_upgraded": 19,
+        "total_mrr_usd": 1631.0
+      },
+      {
+        "cohort_week": "2026-08-10",
+        "channel": "organic_search",
+        "platform": "ios_app",
+        "users_signup": 275,
+        "users_activated": 156,
+        "users_core_action": 104,
+        "users_upgraded": 35,
+        "total_mrr_usd": 3735.0
+      },
+      {
+        "cohort_week": "2026-08-10",
+        "channel": "organic_search",
+        "platform": "mobile_web",
+        "users_signup": 385,
+        "users_activated": 129,
+        "users_core_action": 69,
+        "users_upgraded": 12,
+        "total_mrr_usd": 1218.0
+      },
+      {
+        "cohort_week": "2026-08-10",
+        "channel": "organic_search",
+        "platform": "web_desktop",
+        "users_signup": 1402,
+        "users_activated": 997,
+        "users_core_action": 758,
+        "users_upgraded": 243,
+        "total_mrr_usd": 22997.0
+      },
+      {
+        "cohort_week": "2026-08-10",
+        "channel": "paid_search",
+        "platform": "android_app",
+        "users_signup": 160,
+        "users_activated": 68,
+        "users_core_action": 48,
+        "users_upgraded": 16,
+        "total_mrr_usd": 1914.0
+      },
+      {
+        "cohort_week": "2026-08-10",
+        "channel": "paid_search",
+        "platform": "ios_app",
+        "users_signup": 187,
+        "users_activated": 115,
+        "users_core_action": 73,
+        "users_upgraded": 26,
+        "total_mrr_usd": 2484.0
+      },
+      {
+        "cohort_week": "2026-08-10",
+        "channel": "paid_search",
+        "platform": "mobile_web",
+        "users_signup": 313,
+        "users_activated": 105,
+        "users_core_action": 58,
+        "users_upgraded": 11,
+        "total_mrr_usd": 829.0
+      },
+      {
+        "cohort_week": "2026-08-10",
+        "channel": "paid_search",
+        "platform": "web_desktop",
+        "users_signup": 969,
+        "users_activated": 702,
+        "users_core_action": 531,
+        "users_upgraded": 159,
+        "total_mrr_usd": 15771.0
+      },
+      {
+        "cohort_week": "2026-08-10",
+        "channel": "partner_launch",
+        "platform": "android_app",
+        "users_signup": 47,
+        "users_activated": 23,
+        "users_core_action": 17,
+        "users_upgraded": 7,
+        "total_mrr_usd": 993.0
+      },
+      {
+        "cohort_week": "2026-08-10",
+        "channel": "partner_launch",
+        "platform": "ios_app",
+        "users_signup": 88,
+        "users_activated": 55,
+        "users_core_action": 37,
+        "users_upgraded": 10,
+        "total_mrr_usd": 720.0
+      },
+      {
+        "cohort_week": "2026-08-10",
+        "channel": "partner_launch",
+        "platform": "mobile_web",
+        "users_signup": 77,
+        "users_activated": 21,
+        "users_core_action": 15,
+        "users_upgraded": 2,
+        "total_mrr_usd": 198.0
+      },
+      {
+        "cohort_week": "2026-08-10",
+        "channel": "partner_launch",
+        "platform": "web_desktop",
+        "users_signup": 457,
+        "users_activated": 318,
+        "users_core_action": 251,
+        "users_upgraded": 88,
+        "total_mrr_usd": 11002.0
+      },
+      {
+        "cohort_week": "2026-08-10",
+        "channel": "referral",
+        "platform": "android_app",
+        "users_signup": 121,
+        "users_activated": 64,
+        "users_core_action": 47,
+        "users_upgraded": 17,
+        "total_mrr_usd": 1643.0
+      },
+      {
+        "cohort_week": "2026-08-10",
+        "channel": "referral",
+        "platform": "ios_app",
+        "users_signup": 179,
+        "users_activated": 113,
+        "users_core_action": 77,
+        "users_upgraded": 29,
+        "total_mrr_usd": 2931.0
+      },
+      {
+        "cohort_week": "2026-08-10",
+        "channel": "referral",
+        "platform": "mobile_web",
+        "users_signup": 187,
+        "users_activated": 84,
+        "users_core_action": 53,
+        "users_upgraded": 14,
+        "total_mrr_usd": 1486.0
+      },
+      {
+        "cohort_week": "2026-08-10",
+        "channel": "referral",
+        "platform": "web_desktop",
+        "users_signup": 583,
+        "users_activated": 463,
+        "users_core_action": 338,
+        "users_upgraded": 121,
+        "total_mrr_usd": 11989.0
+      },
+      {
+        "cohort_week": "2026-08-10",
+        "channel": "social_ads",
+        "platform": "android_app",
+        "users_signup": 188,
+        "users_activated": 66,
+        "users_core_action": 47,
+        "users_upgraded": 8,
+        "total_mrr_usd": 592.0
+      },
+      {
+        "cohort_week": "2026-08-10",
+        "channel": "social_ads",
+        "platform": "ios_app",
+        "users_signup": 193,
+        "users_activated": 90,
+        "users_core_action": 66,
+        "users_upgraded": 24,
+        "total_mrr_usd": 1636.0
+      },
+      {
+        "cohort_week": "2026-08-10",
+        "channel": "social_ads",
+        "platform": "mobile_web",
+        "users_signup": 534,
+        "users_activated": 149,
+        "users_core_action": 82,
+        "users_upgraded": 15,
+        "total_mrr_usd": 995.0
+      },
+      {
+        "cohort_week": "2026-08-10",
+        "channel": "social_ads",
+        "platform": "web_desktop",
+        "users_signup": 219,
+        "users_activated": 148,
+        "users_core_action": 107,
+        "users_upgraded": 21,
+        "total_mrr_usd": 1679.0
+      },
+      {
+        "cohort_week": "2026-08-17",
+        "channel": "organic_search",
+        "platform": "android_app",
+        "users_signup": 173,
+        "users_activated": 71,
+        "users_core_action": 51,
+        "users_upgraded": 14,
+        "total_mrr_usd": 1566.0
+      },
+      {
+        "cohort_week": "2026-08-17",
+        "channel": "organic_search",
+        "platform": "ios_app",
+        "users_signup": 291,
+        "users_activated": 191,
+        "users_core_action": 142,
+        "users_upgraded": 37,
+        "total_mrr_usd": 2863.0
+      },
+      {
+        "cohort_week": "2026-08-17",
+        "channel": "organic_search",
+        "platform": "mobile_web",
+        "users_signup": 339,
+        "users_activated": 118,
+        "users_core_action": 71,
+        "users_upgraded": 13,
+        "total_mrr_usd": 1977.0
+      },
+      {
+        "cohort_week": "2026-08-17",
+        "channel": "organic_search",
+        "platform": "web_desktop",
+        "users_signup": 1454,
+        "users_activated": 1082,
+        "users_core_action": 790,
+        "users_upgraded": 265,
+        "total_mrr_usd": 24905.0
+      },
+      {
+        "cohort_week": "2026-08-17",
+        "channel": "paid_search",
+        "platform": "android_app",
+        "users_signup": 161,
+        "users_activated": 74,
+        "users_core_action": 56,
+        "users_upgraded": 13,
+        "total_mrr_usd": 657.0
+      },
+      {
+        "cohort_week": "2026-08-17",
+        "channel": "paid_search",
+        "platform": "ios_app",
+        "users_signup": 179,
+        "users_activated": 113,
+        "users_core_action": 70,
+        "users_upgraded": 21,
+        "total_mrr_usd": 1969.0
+      },
+      {
+        "cohort_week": "2026-08-17",
+        "channel": "paid_search",
+        "platform": "mobile_web",
+        "users_signup": 314,
+        "users_activated": 121,
+        "users_core_action": 67,
+        "users_upgraded": 13,
+        "total_mrr_usd": 1157.0
+      },
+      {
+        "cohort_week": "2026-08-17",
+        "channel": "paid_search",
+        "platform": "web_desktop",
+        "users_signup": 870,
+        "users_activated": 637,
+        "users_core_action": 482,
+        "users_upgraded": 149,
+        "total_mrr_usd": 14901.0
+      },
+      {
+        "cohort_week": "2026-08-17",
+        "channel": "partner_launch",
+        "platform": "android_app",
+        "users_signup": 56,
+        "users_activated": 31,
+        "users_core_action": 16,
+        "users_upgraded": 8,
+        "total_mrr_usd": 442.0
+      },
+      {
+        "cohort_week": "2026-08-17",
+        "channel": "partner_launch",
+        "platform": "ios_app",
+        "users_signup": 88,
+        "users_activated": 57,
+        "users_core_action": 32,
+        "users_upgraded": 12,
+        "total_mrr_usd": 1428.0
+      },
+      {
+        "cohort_week": "2026-08-17",
+        "channel": "partner_launch",
+        "platform": "mobile_web",
+        "users_signup": 98,
+        "users_activated": 31,
+        "users_core_action": 16,
+        "users_upgraded": 5,
+        "total_mrr_usd": 725.0
+      },
+      {
+        "cohort_week": "2026-08-17",
+        "channel": "partner_launch",
+        "platform": "web_desktop",
+        "users_signup": 506,
+        "users_activated": 370,
+        "users_core_action": 285,
+        "users_upgraded": 105,
+        "total_mrr_usd": 11255.0
+      },
+      {
+        "cohort_week": "2026-08-17",
+        "channel": "referral",
+        "platform": "android_app",
+        "users_signup": 93,
+        "users_activated": 49,
+        "users_core_action": 39,
+        "users_upgraded": 15,
+        "total_mrr_usd": 1805.0
+      },
+      {
+        "cohort_week": "2026-08-17",
+        "channel": "referral",
+        "platform": "ios_app",
+        "users_signup": 159,
+        "users_activated": 102,
+        "users_core_action": 70,
+        "users_upgraded": 28,
+        "total_mrr_usd": 2532.0
+      },
+      {
+        "cohort_week": "2026-08-17",
+        "channel": "referral",
+        "platform": "mobile_web",
+        "users_signup": 188,
+        "users_activated": 80,
+        "users_core_action": 51,
+        "users_upgraded": 22,
+        "total_mrr_usd": 2738.0
+      },
+      {
+        "cohort_week": "2026-08-17",
+        "channel": "referral",
+        "platform": "web_desktop",
+        "users_signup": 592,
+        "users_activated": 475,
+        "users_core_action": 357,
+        "users_upgraded": 138,
+        "total_mrr_usd": 13572.0
+      },
+      {
+        "cohort_week": "2026-08-17",
+        "channel": "social_ads",
+        "platform": "android_app",
+        "users_signup": 203,
+        "users_activated": 84,
+        "users_core_action": 57,
+        "users_upgraded": 11,
+        "total_mrr_usd": 749.0
+      },
+      {
+        "cohort_week": "2026-08-17",
+        "channel": "social_ads",
+        "platform": "ios_app",
+        "users_signup": 152,
+        "users_activated": 84,
+        "users_core_action": 64,
+        "users_upgraded": 28,
+        "total_mrr_usd": 2022.0
+      },
+      {
+        "cohort_week": "2026-08-17",
+        "channel": "social_ads",
+        "platform": "mobile_web",
+        "users_signup": 481,
+        "users_activated": 140,
+        "users_core_action": 84,
+        "users_upgraded": 16,
+        "total_mrr_usd": 1474.0
+      },
+      {
+        "cohort_week": "2026-08-17",
+        "channel": "social_ads",
+        "platform": "web_desktop",
+        "users_signup": 203,
+        "users_activated": 134,
+        "users_core_action": 91,
+        "users_upgraded": 23,
+        "total_mrr_usd": 1527.0
+      },
+      {
+        "cohort_week": "2026-08-24",
+        "channel": "organic_search",
+        "platform": "android_app",
+        "users_signup": 181,
+        "users_activated": 103,
+        "users_core_action": 69,
+        "users_upgraded": 22,
+        "total_mrr_usd": 1568.0
+      },
+      {
+        "cohort_week": "2026-08-24",
+        "channel": "organic_search",
+        "platform": "ios_app",
+        "users_signup": 269,
+        "users_activated": 154,
+        "users_core_action": 108,
+        "users_upgraded": 38,
+        "total_mrr_usd": 3112.0
+      },
+      {
+        "cohort_week": "2026-08-24",
+        "channel": "organic_search",
+        "platform": "mobile_web",
+        "users_signup": 398,
+        "users_activated": 143,
+        "users_core_action": 74,
+        "users_upgraded": 16,
+        "total_mrr_usd": 884.0
+      },
+      {
+        "cohort_week": "2026-08-24",
+        "channel": "organic_search",
+        "platform": "web_desktop",
+        "users_signup": 1453,
+        "users_activated": 1066,
+        "users_core_action": 784,
+        "users_upgraded": 222,
+        "total_mrr_usd": 20868.0
+      },
+      {
+        "cohort_week": "2026-08-24",
+        "channel": "paid_search",
+        "platform": "android_app",
+        "users_signup": 178,
+        "users_activated": 78,
+        "users_core_action": 58,
+        "users_upgraded": 27,
+        "total_mrr_usd": 2803.0
+      },
+      {
+        "cohort_week": "2026-08-24",
+        "channel": "paid_search",
+        "platform": "ios_app",
+        "users_signup": 180,
+        "users_activated": 109,
+        "users_core_action": 74,
+        "users_upgraded": 23,
+        "total_mrr_usd": 2537.0
+      },
+      {
+        "cohort_week": "2026-08-24",
+        "channel": "paid_search",
+        "platform": "mobile_web",
+        "users_signup": 325,
+        "users_activated": 123,
+        "users_core_action": 65,
+        "users_upgraded": 12,
+        "total_mrr_usd": 1358.0
+      },
+      {
+        "cohort_week": "2026-08-24",
+        "channel": "paid_search",
+        "platform": "web_desktop",
+        "users_signup": 941,
+        "users_activated": 700,
+        "users_core_action": 508,
+        "users_upgraded": 162,
+        "total_mrr_usd": 16508.0
+      },
+      {
+        "cohort_week": "2026-08-24",
+        "channel": "partner_launch",
+        "platform": "android_app",
+        "users_signup": 50,
+        "users_activated": 24,
+        "users_core_action": 17,
+        "users_upgraded": 5,
+        "total_mrr_usd": 1025.0
+      },
+      {
+        "cohort_week": "2026-08-24",
+        "channel": "partner_launch",
+        "platform": "ios_app",
+        "users_signup": 64,
+        "users_activated": 39,
+        "users_core_action": 24,
+        "users_upgraded": 9,
+        "total_mrr_usd": 981.0
+      },
+      {
+        "cohort_week": "2026-08-24",
+        "channel": "partner_launch",
+        "platform": "mobile_web",
+        "users_signup": 83,
+        "users_activated": 32,
+        "users_core_action": 17,
+        "users_upgraded": 3,
+        "total_mrr_usd": 597.0
+      },
+      {
+        "cohort_week": "2026-08-24",
+        "channel": "partner_launch",
+        "platform": "web_desktop",
+        "users_signup": 414,
+        "users_activated": 312,
+        "users_core_action": 239,
+        "users_upgraded": 81,
+        "total_mrr_usd": 8399.0
+      },
+      {
+        "cohort_week": "2026-08-24",
+        "channel": "referral",
+        "platform": "android_app",
+        "users_signup": 125,
+        "users_activated": 70,
+        "users_core_action": 43,
+        "users_upgraded": 17,
+        "total_mrr_usd": 1783.0
+      },
+      {
+        "cohort_week": "2026-08-24",
+        "channel": "referral",
+        "platform": "ios_app",
+        "users_signup": 171,
+        "users_activated": 121,
+        "users_core_action": 87,
+        "users_upgraded": 34,
+        "total_mrr_usd": 3726.0
+      },
+      {
+        "cohort_week": "2026-08-24",
+        "channel": "referral",
+        "platform": "mobile_web",
+        "users_signup": 203,
+        "users_activated": 88,
+        "users_core_action": 46,
+        "users_upgraded": 17,
+        "total_mrr_usd": 2153.0
+      },
+      {
+        "cohort_week": "2026-08-24",
+        "channel": "referral",
+        "platform": "web_desktop",
+        "users_signup": 618,
+        "users_activated": 507,
+        "users_core_action": 375,
+        "users_upgraded": 141,
+        "total_mrr_usd": 14549.0
+      },
+      {
+        "cohort_week": "2026-08-24",
+        "channel": "social_ads",
+        "platform": "android_app",
+        "users_signup": 167,
+        "users_activated": 51,
+        "users_core_action": 35,
+        "users_upgraded": 5,
+        "total_mrr_usd": 285.0
+      },
+      {
+        "cohort_week": "2026-08-24",
+        "channel": "social_ads",
+        "platform": "ios_app",
+        "users_signup": 187,
+        "users_activated": 104,
+        "users_core_action": 79,
+        "users_upgraded": 20,
+        "total_mrr_usd": 1870.0
+      },
+      {
+        "cohort_week": "2026-08-24",
+        "channel": "social_ads",
+        "platform": "mobile_web",
+        "users_signup": 494,
+        "users_activated": 148,
+        "users_core_action": 83,
+        "users_upgraded": 9,
+        "total_mrr_usd": 401.0
+      },
+      {
+        "cohort_week": "2026-08-24",
+        "channel": "social_ads",
+        "platform": "web_desktop",
+        "users_signup": 226,
+        "users_activated": 147,
+        "users_core_action": 105,
+        "users_upgraded": 31,
+        "total_mrr_usd": 2609.0
+      },
+      {
+        "cohort_week": "2026-08-31",
+        "channel": "organic_search",
+        "platform": "android_app",
+        "users_signup": 177,
+        "users_activated": 79,
+        "users_core_action": 51,
+        "users_upgraded": 14,
+        "total_mrr_usd": 1196.0
+      },
+      {
+        "cohort_week": "2026-08-31",
+        "channel": "organic_search",
+        "platform": "ios_app",
+        "users_signup": 258,
+        "users_activated": 156,
+        "users_core_action": 105,
+        "users_upgraded": 21,
+        "total_mrr_usd": 2489.0
+      },
+      {
+        "cohort_week": "2026-08-31",
+        "channel": "organic_search",
+        "platform": "mobile_web",
+        "users_signup": 359,
+        "users_activated": 133,
+        "users_core_action": 78,
+        "users_upgraded": 13,
+        "total_mrr_usd": 1307.0
+      },
+      {
+        "cohort_week": "2026-08-31",
+        "channel": "organic_search",
+        "platform": "web_desktop",
+        "users_signup": 1503,
+        "users_activated": 1110,
+        "users_core_action": 807,
+        "users_upgraded": 238,
+        "total_mrr_usd": 18622.0
+      },
+      {
+        "cohort_week": "2026-08-31",
+        "channel": "paid_search",
+        "platform": "android_app",
+        "users_signup": 128,
+        "users_activated": 51,
+        "users_core_action": 36,
+        "users_upgraded": 8,
+        "total_mrr_usd": 812.0
+      },
+      {
+        "cohort_week": "2026-08-31",
+        "channel": "paid_search",
+        "platform": "ios_app",
+        "users_signup": 189,
+        "users_activated": 115,
+        "users_core_action": 83,
+        "users_upgraded": 27,
+        "total_mrr_usd": 2003.0
+      },
+      {
+        "cohort_week": "2026-08-31",
+        "channel": "paid_search",
+        "platform": "mobile_web",
+        "users_signup": 319,
+        "users_activated": 113,
+        "users_core_action": 69,
+        "users_upgraded": 21,
+        "total_mrr_usd": 2199.0
+      },
+      {
+        "cohort_week": "2026-08-31",
+        "channel": "paid_search",
+        "platform": "web_desktop",
+        "users_signup": 974,
+        "users_activated": 700,
+        "users_core_action": 534,
+        "users_upgraded": 171,
+        "total_mrr_usd": 15789.0
+      },
+      {
+        "cohort_week": "2026-08-31",
+        "channel": "partner_launch",
+        "platform": "android_app",
+        "users_signup": 55,
+        "users_activated": 26,
+        "users_core_action": 18,
+        "users_upgraded": 3,
+        "total_mrr_usd": 297.0
+      },
+      {
+        "cohort_week": "2026-08-31",
+        "channel": "partner_launch",
+        "platform": "ios_app",
+        "users_signup": 89,
+        "users_activated": 49,
+        "users_core_action": 35,
+        "users_upgraded": 10,
+        "total_mrr_usd": 1080.0
+      },
+      {
+        "cohort_week": "2026-08-31",
+        "channel": "partner_launch",
+        "platform": "mobile_web",
+        "users_signup": 74,
+        "users_activated": 19,
+        "users_core_action": 9,
+        "users_upgraded": 2,
+        "total_mrr_usd": 128.0
+      },
+      {
+        "cohort_week": "2026-08-31",
+        "channel": "partner_launch",
+        "platform": "web_desktop",
+        "users_signup": 442,
+        "users_activated": 320,
+        "users_core_action": 241,
+        "users_upgraded": 83,
+        "total_mrr_usd": 10137.0
+      },
+      {
+        "cohort_week": "2026-08-31",
+        "channel": "referral",
+        "platform": "android_app",
+        "users_signup": 121,
+        "users_activated": 59,
+        "users_core_action": 42,
+        "users_upgraded": 19,
+        "total_mrr_usd": 2121.0
+      },
+      {
+        "cohort_week": "2026-08-31",
+        "channel": "referral",
+        "platform": "ios_app",
+        "users_signup": 150,
+        "users_activated": 105,
+        "users_core_action": 71,
+        "users_upgraded": 30,
+        "total_mrr_usd": 2810.0
+      },
+      {
+        "cohort_week": "2026-08-31",
+        "channel": "referral",
+        "platform": "mobile_web",
+        "users_signup": 180,
+        "users_activated": 77,
+        "users_core_action": 43,
+        "users_upgraded": 12,
+        "total_mrr_usd": 1138.0
+      },
+      {
+        "cohort_week": "2026-08-31",
+        "channel": "referral",
+        "platform": "web_desktop",
+        "users_signup": 550,
+        "users_activated": 437,
+        "users_core_action": 335,
+        "users_upgraded": 138,
+        "total_mrr_usd": 15122.0
+      },
+      {
+        "cohort_week": "2026-08-31",
+        "channel": "social_ads",
+        "platform": "android_app",
+        "users_signup": 204,
+        "users_activated": 71,
+        "users_core_action": 47,
+        "users_upgraded": 12,
+        "total_mrr_usd": 778.0
+      },
+      {
+        "cohort_week": "2026-08-31",
+        "channel": "social_ads",
+        "platform": "ios_app",
+        "users_signup": 185,
+        "users_activated": 104,
+        "users_core_action": 61,
+        "users_upgraded": 14,
+        "total_mrr_usd": 756.0
+      },
+      {
+        "cohort_week": "2026-08-31",
+        "channel": "social_ads",
+        "platform": "mobile_web",
+        "users_signup": 508,
+        "users_activated": 133,
+        "users_core_action": 71,
+        "users_upgraded": 14,
+        "total_mrr_usd": 976.0
+      },
+      {
+        "cohort_week": "2026-08-31",
+        "channel": "social_ads",
+        "platform": "web_desktop",
+        "users_signup": 216,
+        "users_activated": 144,
+        "users_core_action": 110,
+        "users_upgraded": 41,
+        "total_mrr_usd": 2689.0
+      },
+      {
+        "cohort_week": "2026-09-07",
+        "channel": "organic_search",
+        "platform": "android_app",
+        "users_signup": 179,
+        "users_activated": 84,
+        "users_core_action": 57,
+        "users_upgraded": 15,
+        "total_mrr_usd": 1515.0
+      },
+      {
+        "cohort_week": "2026-09-07",
+        "channel": "organic_search",
+        "platform": "ios_app",
+        "users_signup": 298,
+        "users_activated": 165,
+        "users_core_action": 101,
+        "users_upgraded": 28,
+        "total_mrr_usd": 2612.0
+      },
+      {
+        "cohort_week": "2026-09-07",
+        "channel": "organic_search",
+        "platform": "mobile_web",
+        "users_signup": 314,
+        "users_activated": 108,
+        "users_core_action": 53,
+        "users_upgraded": 13,
+        "total_mrr_usd": 1167.0
+      },
+      {
+        "cohort_week": "2026-09-07",
+        "channel": "organic_search",
+        "platform": "web_desktop",
+        "users_signup": 1421,
+        "users_activated": 1035,
+        "users_core_action": 767,
+        "users_upgraded": 248,
+        "total_mrr_usd": 24322.0
+      },
+      {
+        "cohort_week": "2026-09-07",
+        "channel": "paid_search",
+        "platform": "android_app",
+        "users_signup": 143,
+        "users_activated": 59,
+        "users_core_action": 35,
+        "users_upgraded": 8,
+        "total_mrr_usd": 442.0
+      },
+      {
+        "cohort_week": "2026-09-07",
+        "channel": "paid_search",
+        "platform": "ios_app",
+        "users_signup": 191,
+        "users_activated": 128,
+        "users_core_action": 87,
+        "users_upgraded": 28,
+        "total_mrr_usd": 2832.0
+      },
+      {
+        "cohort_week": "2026-09-07",
+        "channel": "paid_search",
+        "platform": "mobile_web",
+        "users_signup": 323,
+        "users_activated": 97,
+        "users_core_action": 49,
+        "users_upgraded": 10,
+        "total_mrr_usd": 790.0
+      },
+      {
+        "cohort_week": "2026-09-07",
+        "channel": "paid_search",
+        "platform": "web_desktop",
+        "users_signup": 994,
+        "users_activated": 712,
+        "users_core_action": 517,
+        "users_upgraded": 161,
+        "total_mrr_usd": 16419.0
+      },
+      {
+        "cohort_week": "2026-09-07",
+        "channel": "partner_launch",
+        "platform": "android_app",
+        "users_signup": 40,
+        "users_activated": 23,
+        "users_core_action": 15,
+        "users_upgraded": 7,
+        "total_mrr_usd": 1073.0
+      },
+      {
+        "cohort_week": "2026-09-07",
+        "channel": "partner_launch",
+        "platform": "ios_app",
+        "users_signup": 72,
+        "users_activated": 41,
+        "users_core_action": 25,
+        "users_upgraded": 11,
+        "total_mrr_usd": 1409.0
+      },
+      {
+        "cohort_week": "2026-09-07",
+        "channel": "partner_launch",
+        "platform": "mobile_web",
+        "users_signup": 77,
+        "users_activated": 28,
+        "users_core_action": 14,
+        "users_upgraded": 7,
+        "total_mrr_usd": 703.0
+      },
+      {
+        "cohort_week": "2026-09-07",
+        "channel": "partner_launch",
+        "platform": "web_desktop",
+        "users_signup": 472,
+        "users_activated": 359,
+        "users_core_action": 278,
+        "users_upgraded": 105,
+        "total_mrr_usd": 9545.0
+      },
+      {
+        "cohort_week": "2026-09-07",
+        "channel": "referral",
+        "platform": "android_app",
+        "users_signup": 97,
+        "users_activated": 52,
+        "users_core_action": 29,
+        "users_upgraded": 15,
+        "total_mrr_usd": 1155.0
+      },
+      {
+        "cohort_week": "2026-09-07",
+        "channel": "referral",
+        "platform": "ios_app",
+        "users_signup": 167,
+        "users_activated": 120,
+        "users_core_action": 79,
+        "users_upgraded": 23,
+        "total_mrr_usd": 2537.0
+      },
+      {
+        "cohort_week": "2026-09-07",
+        "channel": "referral",
+        "platform": "mobile_web",
+        "users_signup": 166,
+        "users_activated": 74,
+        "users_core_action": 40,
+        "users_upgraded": 10,
+        "total_mrr_usd": 570.0
+      },
+      {
+        "cohort_week": "2026-09-07",
+        "channel": "referral",
+        "platform": "web_desktop",
+        "users_signup": 576,
+        "users_activated": 457,
+        "users_core_action": 355,
+        "users_upgraded": 150,
+        "total_mrr_usd": 16050.0
+      },
+      {
+        "cohort_week": "2026-09-07",
+        "channel": "social_ads",
+        "platform": "android_app",
+        "users_signup": 200,
+        "users_activated": 78,
+        "users_core_action": 45,
+        "users_upgraded": 12,
+        "total_mrr_usd": 628.0
+      },
+      {
+        "cohort_week": "2026-09-07",
+        "channel": "social_ads",
+        "platform": "ios_app",
+        "users_signup": 161,
+        "users_activated": 76,
+        "users_core_action": 54,
+        "users_upgraded": 16,
+        "total_mrr_usd": 1254.0
+      },
+      {
+        "cohort_week": "2026-09-07",
+        "channel": "social_ads",
+        "platform": "mobile_web",
+        "users_signup": 475,
+        "users_activated": 140,
+        "users_core_action": 78,
+        "users_upgraded": 14,
+        "total_mrr_usd": 1276.0
+      },
+      {
+        "cohort_week": "2026-09-07",
+        "channel": "social_ads",
+        "platform": "web_desktop",
+        "users_signup": 206,
+        "users_activated": 140,
+        "users_core_action": 101,
+        "users_upgraded": 32,
+        "total_mrr_usd": 2358.0
+      },
+      {
+        "cohort_week": "2026-09-14",
+        "channel": "organic_search",
+        "platform": "android_app",
+        "users_signup": 182,
+        "users_activated": 90,
+        "users_core_action": 61,
+        "users_upgraded": 21,
+        "total_mrr_usd": 1909.0
+      },
+      {
+        "cohort_week": "2026-09-14",
+        "channel": "organic_search",
+        "platform": "ios_app",
+        "users_signup": 276,
+        "users_activated": 171,
+        "users_core_action": 129,
+        "users_upgraded": 38,
+        "total_mrr_usd": 3552.0
+      },
+      {
+        "cohort_week": "2026-09-14",
+        "channel": "organic_search",
+        "platform": "mobile_web",
+        "users_signup": 344,
+        "users_activated": 111,
+        "users_core_action": 62,
+        "users_upgraded": 12,
+        "total_mrr_usd": 1138.0
+      },
+      {
+        "cohort_week": "2026-09-14",
+        "channel": "organic_search",
+        "platform": "web_desktop",
+        "users_signup": 1477,
+        "users_activated": 1046,
+        "users_core_action": 776,
+        "users_upgraded": 263,
+        "total_mrr_usd": 22387.0
+      },
+      {
+        "cohort_week": "2026-09-14",
+        "channel": "paid_search",
+        "platform": "android_app",
+        "users_signup": 160,
+        "users_activated": 62,
+        "users_core_action": 43,
+        "users_upgraded": 14,
+        "total_mrr_usd": 1716.0
+      },
+      {
+        "cohort_week": "2026-09-14",
+        "channel": "paid_search",
+        "platform": "ios_app",
+        "users_signup": 188,
+        "users_activated": 113,
+        "users_core_action": 73,
+        "users_upgraded": 28,
+        "total_mrr_usd": 2672.0
+      },
+      {
+        "cohort_week": "2026-09-14",
+        "channel": "paid_search",
+        "platform": "mobile_web",
+        "users_signup": 333,
+        "users_activated": 111,
+        "users_core_action": 60,
+        "users_upgraded": 9,
+        "total_mrr_usd": 1131.0
+      },
+      {
+        "cohort_week": "2026-09-14",
+        "channel": "paid_search",
+        "platform": "web_desktop",
+        "users_signup": 909,
+        "users_activated": 655,
+        "users_core_action": 483,
+        "users_upgraded": 168,
+        "total_mrr_usd": 15942.0
+      },
+      {
+        "cohort_week": "2026-09-14",
+        "channel": "partner_launch",
+        "platform": "android_app",
+        "users_signup": 40,
+        "users_activated": 16,
+        "users_core_action": 10,
+        "users_upgraded": 5,
+        "total_mrr_usd": 505.0
+      },
+      {
+        "cohort_week": "2026-09-14",
+        "channel": "partner_launch",
+        "platform": "ios_app",
+        "users_signup": 86,
+        "users_activated": 52,
+        "users_core_action": 37,
+        "users_upgraded": 10,
+        "total_mrr_usd": 930.0
+      },
+      {
+        "cohort_week": "2026-09-14",
+        "channel": "partner_launch",
+        "platform": "mobile_web",
+        "users_signup": 83,
+        "users_activated": 30,
+        "users_core_action": 19,
+        "users_upgraded": 5,
+        "total_mrr_usd": 645.0
+      },
+      {
+        "cohort_week": "2026-09-14",
+        "channel": "partner_launch",
+        "platform": "web_desktop",
+        "users_signup": 499,
+        "users_activated": 367,
+        "users_core_action": 265,
+        "users_upgraded": 73,
+        "total_mrr_usd": 8917.0
+      },
+      {
+        "cohort_week": "2026-09-14",
+        "channel": "referral",
+        "platform": "android_app",
+        "users_signup": 101,
+        "users_activated": 61,
+        "users_core_action": 40,
+        "users_upgraded": 17,
+        "total_mrr_usd": 2093.0
+      },
+      {
+        "cohort_week": "2026-09-14",
+        "channel": "referral",
+        "platform": "ios_app",
+        "users_signup": 168,
+        "users_activated": 112,
+        "users_core_action": 82,
+        "users_upgraded": 21,
+        "total_mrr_usd": 2059.0
+      },
+      {
+        "cohort_week": "2026-09-14",
+        "channel": "referral",
+        "platform": "mobile_web",
+        "users_signup": 193,
+        "users_activated": 80,
+        "users_core_action": 47,
+        "users_upgraded": 15,
+        "total_mrr_usd": 1655.0
+      },
+      {
+        "cohort_week": "2026-09-14",
+        "channel": "referral",
+        "platform": "web_desktop",
+        "users_signup": 593,
+        "users_activated": 471,
+        "users_core_action": 336,
+        "users_upgraded": 122,
+        "total_mrr_usd": 11428.0
+      },
+      {
+        "cohort_week": "2026-09-14",
+        "channel": "social_ads",
+        "platform": "android_app",
+        "users_signup": 194,
+        "users_activated": 72,
+        "users_core_action": 43,
+        "users_upgraded": 11,
+        "total_mrr_usd": 819.0
+      },
+      {
+        "cohort_week": "2026-09-14",
+        "channel": "social_ads",
+        "platform": "ios_app",
+        "users_signup": 164,
+        "users_activated": 87,
+        "users_core_action": 62,
+        "users_upgraded": 17,
+        "total_mrr_usd": 1433.0
+      },
+      {
+        "cohort_week": "2026-09-14",
+        "channel": "social_ads",
+        "platform": "mobile_web",
+        "users_signup": 478,
+        "users_activated": 122,
+        "users_core_action": 74,
+        "users_upgraded": 16,
+        "total_mrr_usd": 1104.0
+      },
+      {
+        "cohort_week": "2026-09-14",
+        "channel": "social_ads",
+        "platform": "web_desktop",
+        "users_signup": 222,
+        "users_activated": 143,
+        "users_core_action": 106,
+        "users_upgraded": 35,
+        "total_mrr_usd": 2885.0
+      },
+      {
+        "cohort_week": "2026-09-21",
+        "channel": "organic_search",
+        "platform": "android_app",
+        "users_signup": 143,
+        "users_activated": 69,
+        "users_core_action": 52,
+        "users_upgraded": 18,
+        "total_mrr_usd": 1812.0
+      },
+      {
+        "cohort_week": "2026-09-21",
+        "channel": "organic_search",
+        "platform": "ios_app",
+        "users_signup": 173,
+        "users_activated": 95,
+        "users_core_action": 61,
+        "users_upgraded": 16,
+        "total_mrr_usd": 1404.0
+      },
+      {
+        "cohort_week": "2026-09-21",
+        "channel": "organic_search",
+        "platform": "mobile_web",
+        "users_signup": 269,
+        "users_activated": 92,
+        "users_core_action": 54,
+        "users_upgraded": 8,
+        "total_mrr_usd": 732.0
+      },
+      {
+        "cohort_week": "2026-09-21",
+        "channel": "organic_search",
+        "platform": "web_desktop",
+        "users_signup": 1057,
+        "users_activated": 765,
+        "users_core_action": 576,
+        "users_upgraded": 164,
+        "total_mrr_usd": 15866.0
+      },
+      {
+        "cohort_week": "2026-09-21",
+        "channel": "paid_search",
+        "platform": "android_app",
+        "users_signup": 141,
+        "users_activated": 53,
+        "users_core_action": 40,
+        "users_upgraded": 14,
+        "total_mrr_usd": 1646.0
+      },
+      {
+        "cohort_week": "2026-09-21",
+        "channel": "paid_search",
+        "platform": "ios_app",
+        "users_signup": 157,
+        "users_activated": 94,
+        "users_core_action": 68,
+        "users_upgraded": 21,
+        "total_mrr_usd": 1539.0
+      },
+      {
+        "cohort_week": "2026-09-21",
+        "channel": "paid_search",
+        "platform": "mobile_web",
+        "users_signup": 236,
+        "users_activated": 81,
+        "users_core_action": 48,
+        "users_upgraded": 12,
+        "total_mrr_usd": 1498.0
+      },
+      {
+        "cohort_week": "2026-09-21",
+        "channel": "paid_search",
+        "platform": "web_desktop",
+        "users_signup": 785,
+        "users_activated": 577,
+        "users_core_action": 424,
+        "users_upgraded": 131,
+        "total_mrr_usd": 12949.0
+      },
+      {
+        "cohort_week": "2026-09-21",
+        "channel": "partner_launch",
+        "platform": "android_app",
+        "users_signup": 39,
+        "users_activated": 15,
+        "users_core_action": 8,
+        "users_upgraded": 3,
+        "total_mrr_usd": 377.0
+      },
+      {
+        "cohort_week": "2026-09-21",
+        "channel": "partner_launch",
+        "platform": "ios_app",
+        "users_signup": 54,
+        "users_activated": 29,
+        "users_core_action": 22,
+        "users_upgraded": 3,
+        "total_mrr_usd": 377.0
+      },
+      {
+        "cohort_week": "2026-09-21",
+        "channel": "partner_launch",
+        "platform": "mobile_web",
+        "users_signup": 59,
+        "users_activated": 19,
+        "users_core_action": 10,
+        "users_upgraded": 4,
+        "total_mrr_usd": 326.0
+      },
+      {
+        "cohort_week": "2026-09-21",
+        "channel": "partner_launch",
+        "platform": "web_desktop",
+        "users_signup": 375,
+        "users_activated": 271,
+        "users_core_action": 204,
+        "users_upgraded": 67,
+        "total_mrr_usd": 6963.0
+      },
+      {
+        "cohort_week": "2026-09-21",
+        "channel": "referral",
+        "platform": "android_app",
+        "users_signup": 105,
+        "users_activated": 62,
+        "users_core_action": 47,
+        "users_upgraded": 22,
+        "total_mrr_usd": 2228.0
+      },
+      {
+        "cohort_week": "2026-09-21",
+        "channel": "referral",
+        "platform": "ios_app",
+        "users_signup": 139,
+        "users_activated": 90,
+        "users_core_action": 65,
+        "users_upgraded": 18,
+        "total_mrr_usd": 1892.0
+      },
+      {
+        "cohort_week": "2026-09-21",
+        "channel": "referral",
+        "platform": "mobile_web",
+        "users_signup": 125,
+        "users_activated": 54,
+        "users_core_action": 30,
+        "users_upgraded": 7,
+        "total_mrr_usd": 773.0
+      },
+      {
+        "cohort_week": "2026-09-21",
+        "channel": "referral",
+        "platform": "web_desktop",
+        "users_signup": 464,
+        "users_activated": 379,
+        "users_core_action": 269,
+        "users_upgraded": 101,
+        "total_mrr_usd": 10419.0
+      },
+      {
+        "cohort_week": "2026-09-21",
+        "channel": "social_ads",
+        "platform": "android_app",
+        "users_signup": 431,
+        "users_activated": 157,
+        "users_core_action": 102,
+        "users_upgraded": 26,
+        "total_mrr_usd": 1764.0
+      },
+      {
+        "cohort_week": "2026-09-21",
+        "channel": "social_ads",
+        "platform": "ios_app",
+        "users_signup": 414,
+        "users_activated": 207,
+        "users_core_action": 136,
+        "users_upgraded": 28,
+        "total_mrr_usd": 2242.0
+      },
+      {
+        "cohort_week": "2026-09-21",
+        "channel": "social_ads",
+        "platform": "mobile_web",
+        "users_signup": 1073,
+        "users_activated": 285,
+        "users_core_action": 159,
+        "users_upgraded": 26,
+        "total_mrr_usd": 2624.0
+      },
+      {
+        "cohort_week": "2026-09-21",
+        "channel": "social_ads",
+        "platform": "web_desktop",
+        "users_signup": 493,
+        "users_activated": 331,
+        "users_core_action": 245,
+        "users_upgraded": 58,
+        "total_mrr_usd": 4172.0
+      },
+      {
+        "cohort_week": "2026-09-28",
+        "channel": "organic_search",
+        "platform": "android_app",
+        "users_signup": 123,
+        "users_activated": 58,
+        "users_core_action": 45,
+        "users_upgraded": 15,
+        "total_mrr_usd": 1295.0
+      },
+      {
+        "cohort_week": "2026-09-28",
+        "channel": "organic_search",
+        "platform": "ios_app",
+        "users_signup": 161,
+        "users_activated": 107,
+        "users_core_action": 69,
+        "users_upgraded": 22,
+        "total_mrr_usd": 1708.0
+      },
+      {
+        "cohort_week": "2026-09-28",
+        "channel": "organic_search",
+        "platform": "mobile_web",
+        "users_signup": 261,
+        "users_activated": 93,
+        "users_core_action": 56,
+        "users_upgraded": 14,
+        "total_mrr_usd": 1416.0
+      },
+      {
+        "cohort_week": "2026-09-28",
+        "channel": "organic_search",
+        "platform": "web_desktop",
+        "users_signup": 959,
+        "users_activated": 714,
+        "users_core_action": 540,
+        "users_upgraded": 163,
+        "total_mrr_usd": 13847.0
+      },
+      {
+        "cohort_week": "2026-09-28",
+        "channel": "paid_search",
+        "platform": "android_app",
+        "users_signup": 147,
+        "users_activated": 56,
+        "users_core_action": 38,
+        "users_upgraded": 15,
+        "total_mrr_usd": 1435.0
+      },
+      {
+        "cohort_week": "2026-09-28",
+        "channel": "paid_search",
+        "platform": "ios_app",
+        "users_signup": 140,
+        "users_activated": 92,
+        "users_core_action": 66,
+        "users_upgraded": 24,
+        "total_mrr_usd": 2566.0
+      },
+      {
+        "cohort_week": "2026-09-28",
+        "channel": "paid_search",
+        "platform": "mobile_web",
+        "users_signup": 247,
+        "users_activated": 87,
+        "users_core_action": 44,
+        "users_upgraded": 14,
+        "total_mrr_usd": 1936.0
+      },
+      {
+        "cohort_week": "2026-09-28",
+        "channel": "paid_search",
+        "platform": "web_desktop",
+        "users_signup": 787,
+        "users_activated": 576,
+        "users_core_action": 440,
+        "users_upgraded": 131,
+        "total_mrr_usd": 10839.0
+      },
+      {
+        "cohort_week": "2026-09-28",
+        "channel": "partner_launch",
+        "platform": "android_app",
+        "users_signup": 41,
+        "users_activated": 15,
+        "users_core_action": 10,
+        "users_upgraded": 5,
+        "total_mrr_usd": 355.0
+      },
+      {
+        "cohort_week": "2026-09-28",
+        "channel": "partner_launch",
+        "platform": "ios_app",
+        "users_signup": 56,
+        "users_activated": 31,
+        "users_core_action": 24,
+        "users_upgraded": 10,
+        "total_mrr_usd": 720.0
+      },
+      {
+        "cohort_week": "2026-09-28",
+        "channel": "partner_launch",
+        "platform": "mobile_web",
+        "users_signup": 73,
+        "users_activated": 18,
+        "users_core_action": 12,
+        "users_upgraded": 2,
+        "total_mrr_usd": 128.0
+      },
+      {
+        "cohort_week": "2026-09-28",
+        "channel": "partner_launch",
+        "platform": "web_desktop",
+        "users_signup": 373,
+        "users_activated": 273,
+        "users_core_action": 200,
+        "users_upgraded": 76,
+        "total_mrr_usd": 7524.0
+      },
+      {
+        "cohort_week": "2026-09-28",
+        "channel": "referral",
+        "platform": "android_app",
+        "users_signup": 87,
+        "users_activated": 44,
+        "users_core_action": 34,
+        "users_upgraded": 14,
+        "total_mrr_usd": 1556.0
+      },
+      {
+        "cohort_week": "2026-09-28",
+        "channel": "referral",
+        "platform": "ios_app",
+        "users_signup": 140,
+        "users_activated": 95,
+        "users_core_action": 61,
+        "users_upgraded": 20,
+        "total_mrr_usd": 1290.0
+      },
+      {
+        "cohort_week": "2026-09-28",
+        "channel": "referral",
+        "platform": "mobile_web",
+        "users_signup": 167,
+        "users_activated": 73,
+        "users_core_action": 42,
+        "users_upgraded": 9,
+        "total_mrr_usd": 831.0
+      },
+      {
+        "cohort_week": "2026-09-28",
+        "channel": "referral",
+        "platform": "web_desktop",
+        "users_signup": 363,
+        "users_activated": 280,
+        "users_core_action": 210,
+        "users_upgraded": 77,
+        "total_mrr_usd": 7853.0
+      },
+      {
+        "cohort_week": "2026-09-28",
+        "channel": "social_ads",
+        "platform": "android_app",
+        "users_signup": 399,
+        "users_activated": 150,
+        "users_core_action": 103,
+        "users_upgraded": 31,
+        "total_mrr_usd": 1899.0
+      },
+      {
+        "cohort_week": "2026-09-28",
+        "channel": "social_ads",
+        "platform": "ios_app",
+        "users_signup": 405,
+        "users_activated": 219,
+        "users_core_action": 160,
+        "users_upgraded": 50,
+        "total_mrr_usd": 3170.0
+      },
+      {
+        "cohort_week": "2026-09-28",
+        "channel": "social_ads",
+        "platform": "mobile_web",
+        "users_signup": 1110,
+        "users_activated": 323,
+        "users_core_action": 190,
+        "users_upgraded": 53,
+        "total_mrr_usd": 3907.0
+      },
+      {
+        "cohort_week": "2026-09-28",
+        "channel": "social_ads",
+        "platform": "web_desktop",
+        "users_signup": 446,
+        "users_activated": 295,
+        "users_core_action": 223,
+        "users_upgraded": 74,
+        "total_mrr_usd": 5666.0
+      },
+      {
+        "cohort_week": "2026-10-05",
+        "channel": "organic_search",
+        "platform": "android_app",
+        "users_signup": 142,
+        "users_activated": 68,
+        "users_core_action": 46,
+        "users_upgraded": 10,
+        "total_mrr_usd": 720.0
+      },
+      {
+        "cohort_week": "2026-10-05",
+        "channel": "organic_search",
+        "platform": "ios_app",
+        "users_signup": 187,
+        "users_activated": 122,
+        "users_core_action": 84,
+        "users_upgraded": 23,
+        "total_mrr_usd": 1577.0
+      },
+      {
+        "cohort_week": "2026-10-05",
+        "channel": "organic_search",
+        "platform": "mobile_web",
+        "users_signup": 263,
+        "users_activated": 84,
+        "users_core_action": 52,
+        "users_upgraded": 14,
+        "total_mrr_usd": 1276.0
+      },
+      {
+        "cohort_week": "2026-10-05",
+        "channel": "organic_search",
+        "platform": "web_desktop",
+        "users_signup": 1081,
+        "users_activated": 771,
+        "users_core_action": 602,
+        "users_upgraded": 180,
+        "total_mrr_usd": 15920.0
+      },
+      {
+        "cohort_week": "2026-10-05",
+        "channel": "paid_search",
+        "platform": "android_app",
+        "users_signup": 133,
+        "users_activated": 63,
+        "users_core_action": 42,
+        "users_upgraded": 10,
+        "total_mrr_usd": 1090.0
+      },
+      {
+        "cohort_week": "2026-10-05",
+        "channel": "paid_search",
+        "platform": "ios_app",
+        "users_signup": 145,
+        "users_activated": 89,
+        "users_core_action": 67,
+        "users_upgraded": 18,
+        "total_mrr_usd": 1522.0
+      },
+      {
+        "cohort_week": "2026-10-05",
+        "channel": "paid_search",
+        "platform": "mobile_web",
+        "users_signup": 249,
+        "users_activated": 77,
+        "users_core_action": 40,
+        "users_upgraded": 7,
+        "total_mrr_usd": 923.0
+      },
+      {
+        "cohort_week": "2026-10-05",
+        "channel": "paid_search",
+        "platform": "web_desktop",
+        "users_signup": 765,
+        "users_activated": 555,
+        "users_core_action": 418,
+        "users_upgraded": 123,
+        "total_mrr_usd": 12117.0
+      },
+      {
+        "cohort_week": "2026-10-05",
+        "channel": "partner_launch",
+        "platform": "android_app",
+        "users_signup": 43,
+        "users_activated": 20,
+        "users_core_action": 17,
+        "users_upgraded": 8,
+        "total_mrr_usd": 582.0
+      },
+      {
+        "cohort_week": "2026-10-05",
+        "channel": "partner_launch",
+        "platform": "ios_app",
+        "users_signup": 69,
+        "users_activated": 33,
+        "users_core_action": 24,
+        "users_upgraded": 9,
+        "total_mrr_usd": 1121.0
+      },
+      {
+        "cohort_week": "2026-10-05",
+        "channel": "partner_launch",
+        "platform": "mobile_web",
+        "users_signup": 68,
+        "users_activated": 25,
+        "users_core_action": 14,
+        "users_upgraded": 4,
+        "total_mrr_usd": 256.0
+      },
+      {
+        "cohort_week": "2026-10-05",
+        "channel": "partner_launch",
+        "platform": "web_desktop",
+        "users_signup": 361,
+        "users_activated": 279,
+        "users_core_action": 222,
+        "users_upgraded": 69,
+        "total_mrr_usd": 7981.0
+      },
+      {
+        "cohort_week": "2026-10-05",
+        "channel": "referral",
+        "platform": "android_app",
+        "users_signup": 78,
+        "users_activated": 47,
+        "users_core_action": 37,
+        "users_upgraded": 14,
+        "total_mrr_usd": 1856.0
+      },
+      {
+        "cohort_week": "2026-10-05",
+        "channel": "referral",
+        "platform": "ios_app",
+        "users_signup": 128,
+        "users_activated": 95,
+        "users_core_action": 69,
+        "users_upgraded": 27,
+        "total_mrr_usd": 2433.0
+      },
+      {
+        "cohort_week": "2026-10-05",
+        "channel": "referral",
+        "platform": "mobile_web",
+        "users_signup": 157,
+        "users_activated": 59,
+        "users_core_action": 29,
+        "users_upgraded": 5,
+        "total_mrr_usd": 505.0
+      },
+      {
+        "cohort_week": "2026-10-05",
+        "channel": "referral",
+        "platform": "web_desktop",
+        "users_signup": 488,
+        "users_activated": 383,
+        "users_core_action": 279,
+        "users_upgraded": 109,
+        "total_mrr_usd": 11731.0
+      },
+      {
+        "cohort_week": "2026-10-05",
+        "channel": "social_ads",
+        "platform": "android_app",
+        "users_signup": 451,
+        "users_activated": 172,
+        "users_core_action": 113,
+        "users_upgraded": 29,
+        "total_mrr_usd": 2801.0
+      },
+      {
+        "cohort_week": "2026-10-05",
+        "channel": "social_ads",
+        "platform": "ios_app",
+        "users_signup": 405,
+        "users_activated": 211,
+        "users_core_action": 148,
+        "users_upgraded": 30,
+        "total_mrr_usd": 2020.0
+      },
+      {
+        "cohort_week": "2026-10-05",
+        "channel": "social_ads",
+        "platform": "mobile_web",
+        "users_signup": 1069,
+        "users_activated": 293,
+        "users_core_action": 175,
+        "users_upgraded": 35,
+        "total_mrr_usd": 2815.0
+      },
+      {
+        "cohort_week": "2026-10-05",
+        "channel": "social_ads",
+        "platform": "web_desktop",
+        "users_signup": 451,
+        "users_activated": 295,
+        "users_core_action": 211,
+        "users_upgraded": 53,
+        "total_mrr_usd": 3757.0
+      },
+      {
+        "cohort_week": "2026-10-12",
+        "channel": "organic_search",
+        "platform": "android_app",
+        "users_signup": 148,
+        "users_activated": 73,
+        "users_core_action": 46,
+        "users_upgraded": 16,
+        "total_mrr_usd": 1624.0
+      },
+      {
+        "cohort_week": "2026-10-12",
+        "channel": "organic_search",
+        "platform": "ios_app",
+        "users_signup": 203,
+        "users_activated": 123,
+        "users_core_action": 93,
+        "users_upgraded": 26,
+        "total_mrr_usd": 2394.0
+      },
+      {
+        "cohort_week": "2026-10-12",
+        "channel": "organic_search",
+        "platform": "mobile_web",
+        "users_signup": 261,
+        "users_activated": 109,
+        "users_core_action": 61,
+        "users_upgraded": 9,
+        "total_mrr_usd": 911.0
+      },
+      {
+        "cohort_week": "2026-10-12",
+        "channel": "organic_search",
+        "platform": "web_desktop",
+        "users_signup": 1044,
+        "users_activated": 739,
+        "users_core_action": 529,
+        "users_upgraded": 155,
+        "total_mrr_usd": 13245.0
+      },
+      {
+        "cohort_week": "2026-10-12",
+        "channel": "paid_search",
+        "platform": "android_app",
+        "users_signup": 134,
+        "users_activated": 55,
+        "users_core_action": 40,
+        "users_upgraded": 8,
+        "total_mrr_usd": 522.0
+      },
+      {
+        "cohort_week": "2026-10-12",
+        "channel": "paid_search",
+        "platform": "ios_app",
+        "users_signup": 174,
+        "users_activated": 107,
+        "users_core_action": 77,
+        "users_upgraded": 21,
+        "total_mrr_usd": 1689.0
+      },
+      {
+        "cohort_week": "2026-10-12",
+        "channel": "paid_search",
+        "platform": "mobile_web",
+        "users_signup": 255,
+        "users_activated": 90,
+        "users_core_action": 61,
+        "users_upgraded": 18,
+        "total_mrr_usd": 1312.0
+      },
+      {
+        "cohort_week": "2026-10-12",
+        "channel": "paid_search",
+        "platform": "web_desktop",
+        "users_signup": 794,
+        "users_activated": 593,
+        "users_core_action": 429,
+        "users_upgraded": 133,
+        "total_mrr_usd": 13117.0
+      },
+      {
+        "cohort_week": "2026-10-12",
+        "channel": "partner_launch",
+        "platform": "android_app",
+        "users_signup": 26,
+        "users_activated": 13,
+        "users_core_action": 6,
+        "users_upgraded": 1,
+        "total_mrr_usd": 99.0
+      },
+      {
+        "cohort_week": "2026-10-12",
+        "channel": "partner_launch",
+        "platform": "ios_app",
+        "users_signup": 55,
+        "users_activated": 33,
+        "users_core_action": 18,
+        "users_upgraded": 6,
+        "total_mrr_usd": 454.0
+      },
+      {
+        "cohort_week": "2026-10-12",
+        "channel": "partner_launch",
+        "platform": "mobile_web",
+        "users_signup": 64,
+        "users_activated": 28,
+        "users_core_action": 15,
+        "users_upgraded": 4,
+        "total_mrr_usd": 256.0
+      },
+      {
+        "cohort_week": "2026-10-12",
+        "channel": "partner_launch",
+        "platform": "web_desktop",
+        "users_signup": 393,
+        "users_activated": 264,
+        "users_core_action": 193,
+        "users_upgraded": 84,
+        "total_mrr_usd": 9566.0
+      },
+      {
+        "cohort_week": "2026-10-12",
+        "channel": "referral",
+        "platform": "android_app",
+        "users_signup": 83,
+        "users_activated": 44,
+        "users_core_action": 26,
+        "users_upgraded": 13,
+        "total_mrr_usd": 1527.0
+      },
+      {
+        "cohort_week": "2026-10-12",
+        "channel": "referral",
+        "platform": "ios_app",
+        "users_signup": 138,
+        "users_activated": 88,
+        "users_core_action": 62,
+        "users_upgraded": 26,
+        "total_mrr_usd": 1894.0
+      },
+      {
+        "cohort_week": "2026-10-12",
+        "channel": "referral",
+        "platform": "mobile_web",
+        "users_signup": 143,
+        "users_activated": 64,
+        "users_core_action": 39,
+        "users_upgraded": 9,
+        "total_mrr_usd": 1061.0
+      },
+      {
+        "cohort_week": "2026-10-12",
+        "channel": "referral",
+        "platform": "web_desktop",
+        "users_signup": 479,
+        "users_activated": 369,
+        "users_core_action": 280,
+        "users_upgraded": 94,
+        "total_mrr_usd": 9376.0
+      },
+      {
+        "cohort_week": "2026-10-12",
+        "channel": "social_ads",
+        "platform": "android_app",
+        "users_signup": 407,
+        "users_activated": 143,
+        "users_core_action": 94,
+        "users_upgraded": 22,
+        "total_mrr_usd": 1708.0
+      },
+      {
+        "cohort_week": "2026-10-12",
+        "channel": "social_ads",
+        "platform": "ios_app",
+        "users_signup": 386,
+        "users_activated": 224,
+        "users_core_action": 154,
+        "users_upgraded": 41,
+        "total_mrr_usd": 2759.0
+      },
+      {
+        "cohort_week": "2026-10-12",
+        "channel": "social_ads",
+        "platform": "mobile_web",
+        "users_signup": 1121,
+        "users_activated": 313,
+        "users_core_action": 163,
+        "users_upgraded": 27,
+        "total_mrr_usd": 2143.0
+      },
+      {
+        "cohort_week": "2026-10-12",
+        "channel": "social_ads",
+        "platform": "web_desktop",
+        "users_signup": 461,
+        "users_activated": 316,
+        "users_core_action": 237,
+        "users_upgraded": 65,
+        "total_mrr_usd": 3895.0
+      },
+      {
+        "cohort_week": "2026-10-19",
+        "channel": "organic_search",
+        "platform": "android_app",
+        "users_signup": 119,
+        "users_activated": 52,
+        "users_core_action": 32,
+        "users_upgraded": 9,
+        "total_mrr_usd": 1201.0
+      },
+      {
+        "cohort_week": "2026-10-19",
+        "channel": "organic_search",
+        "platform": "ios_app",
+        "users_signup": 204,
+        "users_activated": 117,
+        "users_core_action": 87,
+        "users_upgraded": 28,
+        "total_mrr_usd": 2552.0
+      },
+      {
+        "cohort_week": "2026-10-19",
+        "channel": "organic_search",
+        "platform": "mobile_web",
+        "users_signup": 256,
+        "users_activated": 87,
+        "users_core_action": 49,
+        "users_upgraded": 11,
+        "total_mrr_usd": 959.0
+      },
+      {
+        "cohort_week": "2026-10-19",
+        "channel": "organic_search",
+        "platform": "web_desktop",
+        "users_signup": 997,
+        "users_activated": 724,
+        "users_core_action": 550,
+        "users_upgraded": 167,
+        "total_mrr_usd": 14893.0
+      },
+      {
+        "cohort_week": "2026-10-19",
+        "channel": "paid_search",
+        "platform": "android_app",
+        "users_signup": 115,
+        "users_activated": 60,
+        "users_core_action": 51,
+        "users_upgraded": 18,
+        "total_mrr_usd": 1382.0
+      },
+      {
+        "cohort_week": "2026-10-19",
+        "channel": "paid_search",
+        "platform": "ios_app",
+        "users_signup": 163,
+        "users_activated": 99,
+        "users_core_action": 68,
+        "users_upgraded": 19,
+        "total_mrr_usd": 1851.0
+      },
+      {
+        "cohort_week": "2026-10-19",
+        "channel": "paid_search",
+        "platform": "mobile_web",
+        "users_signup": 244,
+        "users_activated": 80,
+        "users_core_action": 41,
+        "users_upgraded": 5,
+        "total_mrr_usd": 585.0
+      },
+      {
+        "cohort_week": "2026-10-19",
+        "channel": "paid_search",
+        "platform": "web_desktop",
+        "users_signup": 802,
+        "users_activated": 592,
+        "users_core_action": 451,
+        "users_upgraded": 145,
+        "total_mrr_usd": 17205.0
+      },
+      {
+        "cohort_week": "2026-10-19",
+        "channel": "partner_launch",
+        "platform": "android_app",
+        "users_signup": 29,
+        "users_activated": 15,
+        "users_core_action": 12,
+        "users_upgraded": 3,
+        "total_mrr_usd": 227.0
+      },
+      {
+        "cohort_week": "2026-10-19",
+        "channel": "partner_launch",
+        "platform": "ios_app",
+        "users_signup": 52,
+        "users_activated": 30,
+        "users_core_action": 22,
+        "users_upgraded": 8,
+        "total_mrr_usd": 882.0
+      },
+      {
+        "cohort_week": "2026-10-19",
+        "channel": "partner_launch",
+        "platform": "mobile_web",
+        "users_signup": 75,
+        "users_activated": 18,
+        "users_core_action": 11,
+        "users_upgraded": 5,
+        "total_mrr_usd": 505.0
+      },
+      {
+        "cohort_week": "2026-10-19",
+        "channel": "partner_launch",
+        "platform": "web_desktop",
+        "users_signup": 382,
+        "users_activated": 278,
+        "users_core_action": 207,
+        "users_upgraded": 63,
+        "total_mrr_usd": 6447.0
+      },
+      {
+        "cohort_week": "2026-10-19",
+        "channel": "referral",
+        "platform": "android_app",
+        "users_signup": 95,
+        "users_activated": 56,
+        "users_core_action": 37,
+        "users_upgraded": 11,
+        "total_mrr_usd": 739.0
+      },
+      {
+        "cohort_week": "2026-10-19",
+        "channel": "referral",
+        "platform": "ios_app",
+        "users_signup": 120,
+        "users_activated": 88,
+        "users_core_action": 58,
+        "users_upgraded": 21,
+        "total_mrr_usd": 1539.0
+      },
+      {
+        "cohort_week": "2026-10-19",
+        "channel": "referral",
+        "platform": "mobile_web",
+        "users_signup": 147,
+        "users_activated": 61,
+        "users_core_action": 27,
+        "users_upgraded": 7,
+        "total_mrr_usd": 1003.0
+      },
+      {
+        "cohort_week": "2026-10-19",
+        "channel": "referral",
+        "platform": "web_desktop",
+        "users_signup": 458,
+        "users_activated": 350,
+        "users_core_action": 260,
+        "users_upgraded": 98,
+        "total_mrr_usd": 8422.0
+      },
+      {
+        "cohort_week": "2026-10-19",
+        "channel": "social_ads",
+        "platform": "android_app",
+        "users_signup": 460,
+        "users_activated": 165,
+        "users_core_action": 115,
+        "users_upgraded": 33,
+        "total_mrr_usd": 3327.0
+      },
+      {
+        "cohort_week": "2026-10-19",
+        "channel": "social_ads",
+        "platform": "ios_app",
+        "users_signup": 410,
+        "users_activated": 239,
+        "users_core_action": 158,
+        "users_upgraded": 35,
+        "total_mrr_usd": 2015.0
+      },
+      {
+        "cohort_week": "2026-10-19",
+        "channel": "social_ads",
+        "platform": "mobile_web",
+        "users_signup": 1170,
+        "users_activated": 335,
+        "users_core_action": 186,
+        "users_upgraded": 31,
+        "total_mrr_usd": 2189.0
+      },
+      {
+        "cohort_week": "2026-10-19",
+        "channel": "social_ads",
+        "platform": "web_desktop",
+        "users_signup": 468,
+        "users_activated": 301,
+        "users_core_action": 232,
+        "users_upgraded": 58,
+        "total_mrr_usd": 3832.0
+      },
+      {
+        "cohort_week": "2026-10-26",
+        "channel": "organic_search",
+        "platform": "android_app",
+        "users_signup": 141,
+        "users_activated": 64,
+        "users_core_action": 47,
+        "users_upgraded": 17,
+        "total_mrr_usd": 1873.0
+      },
+      {
+        "cohort_week": "2026-10-26",
+        "channel": "organic_search",
+        "platform": "ios_app",
+        "users_signup": 186,
+        "users_activated": 104,
+        "users_core_action": 69,
+        "users_upgraded": 18,
+        "total_mrr_usd": 1962.0
+      },
+      {
+        "cohort_week": "2026-10-26",
+        "channel": "organic_search",
+        "platform": "mobile_web",
+        "users_signup": 265,
+        "users_activated": 100,
+        "users_core_action": 64,
+        "users_upgraded": 15,
+        "total_mrr_usd": 865.0
+      },
+      {
+        "cohort_week": "2026-10-26",
+        "channel": "organic_search",
+        "platform": "web_desktop",
+        "users_signup": 984,
+        "users_activated": 680,
+        "users_core_action": 522,
+        "users_upgraded": 188,
+        "total_mrr_usd": 17012.0
+      },
+      {
+        "cohort_week": "2026-10-26",
+        "channel": "paid_search",
+        "platform": "android_app",
+        "users_signup": 140,
+        "users_activated": 57,
+        "users_core_action": 36,
+        "users_upgraded": 10,
+        "total_mrr_usd": 870.0
+      },
+      {
+        "cohort_week": "2026-10-26",
+        "channel": "paid_search",
+        "platform": "ios_app",
+        "users_signup": 149,
+        "users_activated": 72,
+        "users_core_action": 44,
+        "users_upgraded": 17,
+        "total_mrr_usd": 1503.0
+      },
+      {
+        "cohort_week": "2026-10-26",
+        "channel": "paid_search",
+        "platform": "mobile_web",
+        "users_signup": 274,
+        "users_activated": 92,
+        "users_core_action": 55,
+        "users_upgraded": 16,
+        "total_mrr_usd": 1254.0
+      },
+      {
+        "cohort_week": "2026-10-26",
+        "channel": "paid_search",
+        "platform": "web_desktop",
+        "users_signup": 754,
+        "users_activated": 546,
+        "users_core_action": 402,
+        "users_upgraded": 135,
+        "total_mrr_usd": 12265.0
+      },
+      {
+        "cohort_week": "2026-10-26",
+        "channel": "partner_launch",
+        "platform": "android_app",
+        "users_signup": 32,
+        "users_activated": 12,
+        "users_core_action": 10,
+        "users_upgraded": 1,
+        "total_mrr_usd": 99.0
+      },
+      {
+        "cohort_week": "2026-10-26",
+        "channel": "partner_launch",
+        "platform": "ios_app",
+        "users_signup": 56,
+        "users_activated": 33,
+        "users_core_action": 22,
+        "users_upgraded": 8,
+        "total_mrr_usd": 512.0
+      },
+      {
+        "cohort_week": "2026-10-26",
+        "channel": "partner_launch",
+        "platform": "mobile_web",
+        "users_signup": 63,
+        "users_activated": 32,
+        "users_core_action": 18,
+        "users_upgraded": 2,
+        "total_mrr_usd": 278.0
+      },
+      {
+        "cohort_week": "2026-10-26",
+        "channel": "partner_launch",
+        "platform": "web_desktop",
+        "users_signup": 371,
+        "users_activated": 282,
+        "users_core_action": 216,
+        "users_upgraded": 79,
+        "total_mrr_usd": 9151.0
+      },
+      {
+        "cohort_week": "2026-10-26",
+        "channel": "referral",
+        "platform": "android_app",
+        "users_signup": 92,
+        "users_activated": 56,
+        "users_core_action": 38,
+        "users_upgraded": 14,
+        "total_mrr_usd": 1716.0
+      },
+      {
+        "cohort_week": "2026-10-26",
+        "channel": "referral",
+        "platform": "ios_app",
+        "users_signup": 115,
+        "users_activated": 75,
+        "users_core_action": 55,
+        "users_upgraded": 22,
+        "total_mrr_usd": 1848.0
+      },
+      {
+        "cohort_week": "2026-10-26",
+        "channel": "referral",
+        "platform": "mobile_web",
+        "users_signup": 133,
+        "users_activated": 64,
+        "users_core_action": 36,
+        "users_upgraded": 11,
+        "total_mrr_usd": 1189.0
+      },
+      {
+        "cohort_week": "2026-10-26",
+        "channel": "referral",
+        "platform": "web_desktop",
+        "users_signup": 415,
+        "users_activated": 325,
+        "users_core_action": 249,
+        "users_upgraded": 90,
+        "total_mrr_usd": 8720.0
+      },
+      {
+        "cohort_week": "2026-10-26",
+        "channel": "social_ads",
+        "platform": "android_app",
+        "users_signup": 432,
+        "users_activated": 173,
+        "users_core_action": 124,
+        "users_upgraded": 40,
+        "total_mrr_usd": 3170.0
+      },
+      {
+        "cohort_week": "2026-10-26",
+        "channel": "social_ads",
+        "platform": "ios_app",
+        "users_signup": 390,
+        "users_activated": 210,
+        "users_core_action": 140,
+        "users_upgraded": 36,
+        "total_mrr_usd": 2474.0
+      },
+      {
+        "cohort_week": "2026-10-26",
+        "channel": "social_ads",
+        "platform": "mobile_web",
+        "users_signup": 1138,
+        "users_activated": 324,
+        "users_core_action": 188,
+        "users_upgraded": 39,
+        "total_mrr_usd": 2861.0
+      },
+      {
+        "cohort_week": "2026-10-26",
+        "channel": "social_ads",
+        "platform": "web_desktop",
+        "users_signup": 468,
+        "users_activated": 301,
+        "users_core_action": 224,
+        "users_upgraded": 59,
+        "total_mrr_usd": 4301.0
+      },
+      {
+        "cohort_week": "2026-11-02",
+        "channel": "organic_search",
+        "platform": "android_app",
+        "users_signup": 140,
+        "users_activated": 61,
+        "users_core_action": 45,
+        "users_upgraded": 17,
+        "total_mrr_usd": 1423.0
+      },
+      {
+        "cohort_week": "2026-11-02",
+        "channel": "organic_search",
+        "platform": "ios_app",
+        "users_signup": 191,
+        "users_activated": 116,
+        "users_core_action": 88,
+        "users_upgraded": 28,
+        "total_mrr_usd": 3262.0
+      },
+      {
+        "cohort_week": "2026-11-02",
+        "channel": "organic_search",
+        "platform": "mobile_web",
+        "users_signup": 258,
+        "users_activated": 81,
+        "users_core_action": 54,
+        "users_upgraded": 10,
+        "total_mrr_usd": 1300.0
+      },
+      {
+        "cohort_week": "2026-11-02",
+        "channel": "organic_search",
+        "platform": "web_desktop",
+        "users_signup": 977,
+        "users_activated": 710,
+        "users_core_action": 526,
+        "users_upgraded": 156,
+        "total_mrr_usd": 13914.0
+      },
+      {
+        "cohort_week": "2026-11-02",
+        "channel": "paid_search",
+        "platform": "android_app",
+        "users_signup": 129,
+        "users_activated": 62,
+        "users_core_action": 46,
+        "users_upgraded": 11,
+        "total_mrr_usd": 1039.0
+      },
+      {
+        "cohort_week": "2026-11-02",
+        "channel": "paid_search",
+        "platform": "ios_app",
+        "users_signup": 154,
+        "users_activated": 84,
+        "users_core_action": 60,
+        "users_upgraded": 19,
+        "total_mrr_usd": 2501.0
+      },
+      {
+        "cohort_week": "2026-11-02",
+        "channel": "paid_search",
+        "platform": "mobile_web",
+        "users_signup": 270,
+        "users_activated": 110,
+        "users_core_action": 62,
+        "users_upgraded": 15,
+        "total_mrr_usd": 1365.0
+      },
+      {
+        "cohort_week": "2026-11-02",
+        "channel": "paid_search",
+        "platform": "web_desktop",
+        "users_signup": 804,
+        "users_activated": 590,
+        "users_core_action": 421,
+        "users_upgraded": 137,
+        "total_mrr_usd": 12963.0
+      },
+      {
+        "cohort_week": "2026-11-02",
+        "channel": "partner_launch",
+        "platform": "android_app",
+        "users_signup": 35,
+        "users_activated": 15,
+        "users_core_action": 11,
+        "users_upgraded": 3,
+        "total_mrr_usd": 527.0
+      },
+      {
+        "cohort_week": "2026-11-02",
+        "channel": "partner_launch",
+        "platform": "ios_app",
+        "users_signup": 53,
+        "users_activated": 25,
+        "users_core_action": 16,
+        "users_upgraded": 6,
+        "total_mrr_usd": 684.0
+      },
+      {
+        "cohort_week": "2026-11-02",
+        "channel": "partner_launch",
+        "platform": "mobile_web",
+        "users_signup": 67,
+        "users_activated": 24,
+        "users_core_action": 13,
+        "users_upgraded": 6,
+        "total_mrr_usd": 674.0
+      },
+      {
+        "cohort_week": "2026-11-02",
+        "channel": "partner_launch",
+        "platform": "web_desktop",
+        "users_signup": 385,
+        "users_activated": 281,
+        "users_core_action": 203,
+        "users_upgraded": 72,
+        "total_mrr_usd": 7708.0
+      },
+      {
+        "cohort_week": "2026-11-02",
+        "channel": "referral",
+        "platform": "android_app",
+        "users_signup": 86,
+        "users_activated": 47,
+        "users_core_action": 25,
+        "users_upgraded": 12,
+        "total_mrr_usd": 768.0
+      },
+      {
+        "cohort_week": "2026-11-02",
+        "channel": "referral",
+        "platform": "ios_app",
+        "users_signup": 121,
+        "users_activated": 84,
+        "users_core_action": 64,
+        "users_upgraded": 24,
+        "total_mrr_usd": 2206.0
+      },
+      {
+        "cohort_week": "2026-11-02",
+        "channel": "referral",
+        "platform": "mobile_web",
+        "users_signup": 125,
+        "users_activated": 52,
+        "users_core_action": 31,
+        "users_upgraded": 12,
+        "total_mrr_usd": 1368.0
+      },
+      {
+        "cohort_week": "2026-11-02",
+        "channel": "referral",
+        "platform": "web_desktop",
+        "users_signup": 485,
+        "users_activated": 373,
+        "users_core_action": 285,
+        "users_upgraded": 110,
+        "total_mrr_usd": 10590.0
+      },
+      {
+        "cohort_week": "2026-11-02",
+        "channel": "social_ads",
+        "platform": "android_app",
+        "users_signup": 446,
+        "users_activated": 167,
+        "users_core_action": 111,
+        "users_upgraded": 33,
+        "total_mrr_usd": 2107.0
+      },
+      {
+        "cohort_week": "2026-11-02",
+        "channel": "social_ads",
+        "platform": "ios_app",
+        "users_signup": 402,
+        "users_activated": 191,
+        "users_core_action": 146,
+        "users_upgraded": 34,
+        "total_mrr_usd": 3466.0
+      },
+      {
+        "cohort_week": "2026-11-02",
+        "channel": "social_ads",
+        "platform": "mobile_web",
+        "users_signup": 1030,
+        "users_activated": 267,
+        "users_core_action": 152,
+        "users_upgraded": 26,
+        "total_mrr_usd": 2464.0
+      },
+      {
+        "cohort_week": "2026-11-02",
+        "channel": "social_ads",
+        "platform": "web_desktop",
+        "users_signup": 454,
+        "users_activated": 301,
+        "users_core_action": 208,
+        "users_upgraded": 51,
+        "total_mrr_usd": 3779.0
+      },
+      {
+        "cohort_week": "2026-11-09",
+        "channel": "organic_search",
+        "platform": "android_app",
+        "users_signup": 137,
+        "users_activated": 61,
+        "users_core_action": 46,
+        "users_upgraded": 9,
+        "total_mrr_usd": 471.0
+      },
+      {
+        "cohort_week": "2026-11-09",
+        "channel": "organic_search",
+        "platform": "ios_app",
+        "users_signup": 207,
+        "users_activated": 119,
+        "users_core_action": 91,
+        "users_upgraded": 24,
+        "total_mrr_usd": 2796.0
+      },
+      {
+        "cohort_week": "2026-11-09",
+        "channel": "organic_search",
+        "platform": "mobile_web",
+        "users_signup": 270,
+        "users_activated": 94,
+        "users_core_action": 66,
+        "users_upgraded": 14,
+        "total_mrr_usd": 1706.0
+      },
+      {
+        "cohort_week": "2026-11-09",
+        "channel": "organic_search",
+        "platform": "web_desktop",
+        "users_signup": 1030,
+        "users_activated": 751,
+        "users_core_action": 571,
+        "users_upgraded": 185,
+        "total_mrr_usd": 17265.0
+      },
+      {
+        "cohort_week": "2026-11-09",
+        "channel": "paid_search",
+        "platform": "android_app",
+        "users_signup": 153,
+        "users_activated": 71,
+        "users_core_action": 52,
+        "users_upgraded": 10,
+        "total_mrr_usd": 1010.0
+      },
+      {
+        "cohort_week": "2026-11-09",
+        "channel": "paid_search",
+        "platform": "ios_app",
+        "users_signup": 140,
+        "users_activated": 97,
+        "users_core_action": 67,
+        "users_upgraded": 18,
+        "total_mrr_usd": 942.0
+      },
+      {
+        "cohort_week": "2026-11-09",
+        "channel": "paid_search",
+        "platform": "mobile_web",
+        "users_signup": 269,
+        "users_activated": 90,
+        "users_core_action": 48,
+        "users_upgraded": 5,
+        "total_mrr_usd": 505.0
+      },
+      {
+        "cohort_week": "2026-11-09",
+        "channel": "paid_search",
+        "platform": "web_desktop",
+        "users_signup": 850,
+        "users_activated": 617,
+        "users_core_action": 471,
+        "users_upgraded": 148,
+        "total_mrr_usd": 14472.0
+      },
+      {
+        "cohort_week": "2026-11-09",
+        "channel": "partner_launch",
+        "platform": "android_app",
+        "users_signup": 43,
+        "users_activated": 21,
+        "users_core_action": 14,
+        "users_upgraded": 5,
+        "total_mrr_usd": 575.0
+      },
+      {
+        "cohort_week": "2026-11-09",
+        "channel": "partner_launch",
+        "platform": "ios_app",
+        "users_signup": 56,
+        "users_activated": 33,
+        "users_core_action": 18,
+        "users_upgraded": 7,
+        "total_mrr_usd": 1073.0
+      },
+      {
+        "cohort_week": "2026-11-09",
+        "channel": "partner_launch",
+        "platform": "mobile_web",
+        "users_signup": 61,
+        "users_activated": 25,
+        "users_core_action": 13,
+        "users_upgraded": 3,
+        "total_mrr_usd": 157.0
+      },
+      {
+        "cohort_week": "2026-11-09",
+        "channel": "partner_launch",
+        "platform": "web_desktop",
+        "users_signup": 351,
+        "users_activated": 241,
+        "users_core_action": 172,
+        "users_upgraded": 59,
+        "total_mrr_usd": 6681.0
+      },
+      {
+        "cohort_week": "2026-11-09",
+        "channel": "referral",
+        "platform": "android_app",
+        "users_signup": 87,
+        "users_activated": 52,
+        "users_core_action": 39,
+        "users_upgraded": 12,
+        "total_mrr_usd": 918.0
+      },
+      {
+        "cohort_week": "2026-11-09",
+        "channel": "referral",
+        "platform": "ios_app",
+        "users_signup": 126,
+        "users_activated": 88,
+        "users_core_action": 60,
+        "users_upgraded": 20,
+        "total_mrr_usd": 2530.0
+      },
+      {
+        "cohort_week": "2026-11-09",
+        "channel": "referral",
+        "platform": "mobile_web",
+        "users_signup": 134,
+        "users_activated": 58,
+        "users_core_action": 35,
+        "users_upgraded": 7,
+        "total_mrr_usd": 703.0
+      },
+      {
+        "cohort_week": "2026-11-09",
+        "channel": "referral",
+        "platform": "web_desktop",
+        "users_signup": 415,
+        "users_activated": 340,
+        "users_core_action": 256,
+        "users_upgraded": 91,
+        "total_mrr_usd": 10069.0
+      },
+      {
+        "cohort_week": "2026-11-09",
+        "channel": "social_ads",
+        "platform": "android_app",
+        "users_signup": 399,
+        "users_activated": 165,
+        "users_core_action": 105,
+        "users_upgraded": 28,
+        "total_mrr_usd": 1522.0
+      },
+      {
+        "cohort_week": "2026-11-09",
+        "channel": "social_ads",
+        "platform": "ios_app",
+        "users_signup": 398,
+        "users_activated": 223,
+        "users_core_action": 150,
+        "users_upgraded": 36,
+        "total_mrr_usd": 2474.0
+      },
+      {
+        "cohort_week": "2026-11-09",
+        "channel": "social_ads",
+        "platform": "mobile_web",
+        "users_signup": 1044,
+        "users_activated": 299,
+        "users_core_action": 163,
+        "users_upgraded": 33,
+        "total_mrr_usd": 1747.0
+      },
+      {
+        "cohort_week": "2026-11-09",
+        "channel": "social_ads",
+        "platform": "web_desktop",
+        "users_signup": 484,
+        "users_activated": 320,
+        "users_core_action": 230,
+        "users_upgraded": 61,
+        "total_mrr_usd": 4209.0
+      }
+    ]
+  },
+  "retention": {
+    "overall_curve": [
+      {
+        "day_n": 0,
+        "eligible_users": 100000,
+        "retained_users": 100000,
+        "retention_rate": 1.0
+      },
+      {
+        "day_n": 1,
+        "eligible_users": 100000,
+        "retained_users": 43290,
+        "retention_rate": 0.4329
+      },
+      {
+        "day_n": 2,
+        "eligible_users": 100000,
+        "retained_users": 40838,
+        "retention_rate": 0.4084
+      },
+      {
+        "day_n": 3,
+        "eligible_users": 100000,
+        "retained_users": 37404,
+        "retention_rate": 0.374
+      },
+      {
+        "day_n": 5,
+        "eligible_users": 100000,
+        "retained_users": 36050,
+        "retention_rate": 0.3605
+      },
+      {
+        "day_n": 7,
+        "eligible_users": 100000,
+        "retained_users": 35056,
+        "retention_rate": 0.3506
+      },
+      {
+        "day_n": 10,
+        "eligible_users": 100000,
+        "retained_users": 33829,
+        "retention_rate": 0.3383
+      },
+      {
+        "day_n": 14,
+        "eligible_users": 100000,
+        "retained_users": 32790,
+        "retention_rate": 0.3279
+      },
+      {
+        "day_n": 21,
+        "eligible_users": 94277,
+        "retained_users": 29682,
+        "retention_rate": 0.3148
+      },
+      {
+        "day_n": 30,
+        "eligible_users": 85816,
+        "retained_users": 26075,
+        "retention_rate": 0.3038
+      }
+    ],
+    "by_platform": [
+      {
+        "platform": "web_desktop",
+        "mature_users": 43746,
+        "d1_rate": 0.5627,
+        "d7_rate": 0.4746,
+        "d30_rate": 0.4148
+      },
+      {
+        "platform": "ios_app",
+        "mature_users": 11629,
+        "d1_rate": 0.4315,
+        "d7_rate": 0.344,
+        "d30_rate": 0.2907
+      },
+      {
+        "platform": "android_app",
+        "mature_users": 9634,
+        "d1_rate": 0.33,
+        "d7_rate": 0.2543,
+        "d30_rate": 0.2143
+      },
+      {
+        "platform": "mobile_web",
+        "mature_users": 20807,
+        "d1_rate": 0.2201,
+        "d7_rate": 0.1477,
+        "d30_rate": 0.1193
+      }
+    ],
+    "by_channel": [
+      {
+        "channel": "partner_launch",
+        "mature_users": 7854,
+        "d1_rate": 0.5043,
+        "d7_rate": 0.4148,
+        "d30_rate": 0.3704
+      },
+      {
+        "channel": "referral",
+        "mature_users": 12093,
+        "d1_rate": 0.5076,
+        "d7_rate": 0.4235,
+        "d30_rate": 0.3607
+      },
+      {
+        "channel": "organic_search",
+        "mature_users": 25188,
+        "d1_rate": 0.4733,
+        "d7_rate": 0.3885,
+        "d30_rate": 0.3336
+      },
+      {
+        "channel": "paid_search",
+        "mature_users": 19035,
+        "d1_rate": 0.4592,
+        "d7_rate": 0.3734,
+        "d30_rate": 0.3262
+      },
+      {
+        "channel": "social_ads",
+        "mature_users": 21646,
+        "d1_rate": 0.3064,
+        "d7_rate": 0.2317,
+        "d30_rate": 0.1936
+      }
+    ],
+    "segment_matrix": [
+      {
+        "channel": "referral",
+        "platform": "web_desktop",
+        "mature_users": 6726,
+        "share_of_mature_users": 0.0784,
+        "d1_retained": 4040,
+        "d7_retained": 3503,
+        "d30_retained": 3011,
+        "d1_rate": 0.6007,
+        "d7_rate": 0.5208,
+        "d30_rate": 0.4477,
+        "d30_retention_rank": 1
+      },
+      {
+        "channel": "partner_launch",
+        "platform": "web_desktop",
+        "mature_users": 5482,
+        "share_of_mature_users": 0.0639,
+        "d1_retained": 3180,
+        "d7_retained": 2660,
+        "d30_retained": 2390,
+        "d1_rate": 0.5801,
+        "d7_rate": 0.4852,
+        "d30_rate": 0.436,
+        "d30_retention_rank": 2
+      },
+      {
+        "channel": "paid_search",
+        "platform": "web_desktop",
+        "mature_users": 11212,
+        "share_of_mature_users": 0.1307,
+        "d1_retained": 6321,
+        "d7_retained": 5268,
+        "d30_retained": 4667,
+        "d1_rate": 0.5638,
+        "d7_rate": 0.4699,
+        "d30_rate": 0.4163,
+        "d30_retention_rank": 3
+      },
+      {
+        "channel": "organic_search",
+        "platform": "web_desktop",
+        "mature_users": 16092,
+        "share_of_mature_users": 0.1875,
+        "d1_retained": 8886,
+        "d7_retained": 7536,
+        "d30_retained": 6515,
+        "d1_rate": 0.5522,
+        "d7_rate": 0.4683,
+        "d30_rate": 0.4049,
+        "d30_retention_rank": 4
+      },
+      {
+        "channel": "social_ads",
+        "platform": "web_desktop",
+        "mature_users": 4234,
+        "share_of_mature_users": 0.0493,
+        "d1_retained": 2190,
+        "d7_retained": 1795,
+        "d30_retained": 1564,
+        "d1_rate": 0.5172,
+        "d7_rate": 0.4239,
+        "d30_rate": 0.3694,
+        "d30_retention_rank": 5
+      },
+      {
+        "channel": "referral",
+        "platform": "ios_app",
+        "mature_users": 1933,
+        "share_of_mature_users": 0.0225,
+        "d1_retained": 958,
+        "d7_retained": 763,
+        "d30_retained": 663,
+        "d1_rate": 0.4956,
+        "d7_rate": 0.3947,
+        "d30_rate": 0.343,
+        "d30_retention_rank": 6
+      },
+      {
+        "channel": "organic_search",
+        "platform": "ios_app",
+        "mature_users": 3028,
+        "share_of_mature_users": 0.0353,
+        "d1_retained": 1342,
+        "d7_retained": 1056,
+        "d30_retained": 905,
+        "d1_rate": 0.4432,
+        "d7_rate": 0.3487,
+        "d30_rate": 0.2989,
+        "d30_retention_rank": 7
+      },
+      {
+        "channel": "paid_search",
+        "platform": "ios_app",
+        "mature_users": 2208,
+        "share_of_mature_users": 0.0257,
+        "d1_retained": 970,
+        "d7_retained": 779,
+        "d30_retained": 656,
+        "d1_rate": 0.4393,
+        "d7_rate": 0.3528,
+        "d30_rate": 0.2971,
+        "d30_retention_rank": 8
+      },
+      {
+        "channel": "referral",
+        "platform": "android_app",
+        "mature_users": 1284,
+        "share_of_mature_users": 0.015,
+        "d1_retained": 530,
+        "d7_retained": 418,
+        "d30_retained": 354,
+        "d1_rate": 0.4128,
+        "d7_rate": 0.3255,
+        "d30_rate": 0.2757,
+        "d30_retention_rank": 9
+      },
+      {
+        "channel": "partner_launch",
+        "platform": "ios_app",
+        "mature_users": 888,
+        "share_of_mature_users": 0.0103,
+        "d1_retained": 377,
+        "d7_retained": 302,
+        "d30_retained": 244,
+        "d1_rate": 0.4245,
+        "d7_rate": 0.3401,
+        "d30_rate": 0.2748,
+        "d30_retention_rank": 10
+      },
+      {
+        "channel": "partner_launch",
+        "platform": "android_app",
+        "mature_users": 527,
+        "share_of_mature_users": 0.0061,
+        "d1_retained": 195,
+        "d7_retained": 148,
+        "d30_retained": 143,
+        "d1_rate": 0.37,
+        "d7_rate": 0.2808,
+        "d30_rate": 0.2713,
+        "d30_retention_rank": 11
+      },
+      {
+        "channel": "social_ads",
+        "platform": "ios_app",
+        "mature_users": 3572,
+        "share_of_mature_users": 0.0416,
+        "d1_retained": 1371,
+        "d7_retained": 1100,
+        "d30_retained": 912,
+        "d1_rate": 0.3838,
+        "d7_rate": 0.308,
+        "d30_rate": 0.2553,
+        "d30_retention_rank": 12
+      },
+      {
+        "channel": "organic_search",
+        "platform": "android_app",
+        "mature_users": 2051,
+        "share_of_mature_users": 0.0239,
+        "d1_retained": 733,
+        "d7_retained": 581,
+        "d30_retained": 474,
+        "d1_rate": 0.3574,
+        "d7_rate": 0.2833,
+        "d30_rate": 0.2311,
+        "d30_retention_rank": 13
+      },
+      {
+        "channel": "paid_search",
+        "platform": "android_app",
+        "mature_users": 1881,
+        "share_of_mature_users": 0.0219,
+        "d1_retained": 588,
+        "d7_retained": 470,
+        "d30_retained": 393,
+        "d1_rate": 0.3126,
+        "d7_rate": 0.2499,
+        "d30_rate": 0.2089,
+        "d30_retention_rank": 14
+      },
+      {
+        "channel": "social_ads",
+        "platform": "android_app",
+        "mature_users": 3891,
+        "share_of_mature_users": 0.0453,
+        "d1_retained": 1133,
+        "d7_retained": 833,
+        "d30_retained": 701,
+        "d1_rate": 0.2912,
+        "d7_rate": 0.2141,
+        "d30_rate": 0.1802,
+        "d30_retention_rank": 15
+      },
+      {
+        "channel": "referral",
+        "platform": "mobile_web",
+        "mature_users": 2150,
+        "share_of_mature_users": 0.0251,
+        "d1_retained": 611,
+        "d7_retained": 437,
+        "d30_retained": 334,
+        "d1_rate": 0.2842,
+        "d7_rate": 0.2033,
+        "d30_rate": 0.1553,
+        "d30_retention_rank": 16
+      },
+      {
+        "channel": "partner_launch",
+        "platform": "mobile_web",
+        "mature_users": 957,
+        "share_of_mature_users": 0.0112,
+        "d1_retained": 209,
+        "d7_retained": 148,
+        "d30_retained": 132,
+        "d1_rate": 0.2184,
+        "d7_rate": 0.1546,
+        "d30_rate": 0.1379,
+        "d30_retention_rank": 17
+      },
+      {
+        "channel": "paid_search",
+        "platform": "mobile_web",
+        "mature_users": 3734,
+        "share_of_mature_users": 0.0435,
+        "d1_retained": 862,
+        "d7_retained": 590,
+        "d30_retained": 494,
+        "d1_rate": 0.2309,
+        "d7_rate": 0.158,
+        "d30_rate": 0.1323,
+        "d30_retention_rank": 18
+      },
+      {
+        "channel": "organic_search",
+        "platform": "mobile_web",
+        "mature_users": 4017,
+        "share_of_mature_users": 0.0468,
+        "d1_retained": 960,
+        "d7_retained": 612,
+        "d30_retained": 509,
+        "d1_rate": 0.239,
+        "d7_rate": 0.1524,
+        "d30_rate": 0.1267,
+        "d30_retention_rank": 19
+      },
+      {
+        "channel": "social_ads",
+        "platform": "mobile_web",
+        "mature_users": 9949,
+        "share_of_mature_users": 0.1159,
+        "d1_retained": 1938,
+        "d7_retained": 1287,
+        "d30_retained": 1014,
+        "d1_rate": 0.1948,
+        "d7_rate": 0.1294,
+        "d30_rate": 0.1019,
+        "d30_retention_rank": 20
+      }
+    ],
+    "cohort_matrix": [
+      {
+        "cohort_week": "2026-08-03",
+        "day_n": 0,
+        "eligible_users": 6641,
+        "retained_users": 6641,
+        "retention_rate": 1.0,
+        "delta_from_prev_milestone": null
+      },
+      {
+        "cohort_week": "2026-08-03",
+        "day_n": 1,
+        "eligible_users": 6641,
+        "retained_users": 3015,
+        "retention_rate": 0.454,
+        "delta_from_prev_milestone": -0.546
+      },
+      {
+        "cohort_week": "2026-08-03",
+        "day_n": 2,
+        "eligible_users": 6641,
+        "retained_users": 2785,
+        "retention_rate": 0.4194,
+        "delta_from_prev_milestone": -0.0346
+      },
+      {
+        "cohort_week": "2026-08-03",
+        "day_n": 3,
+        "eligible_users": 6641,
+        "retained_users": 2637,
+        "retention_rate": 0.3971,
+        "delta_from_prev_milestone": -0.0223
+      },
+      {
+        "cohort_week": "2026-08-03",
+        "day_n": 5,
+        "eligible_users": 6641,
+        "retained_users": 2499,
+        "retention_rate": 0.3763,
+        "delta_from_prev_milestone": -0.0208
+      },
+      {
+        "cohort_week": "2026-08-03",
+        "day_n": 7,
+        "eligible_users": 6641,
+        "retained_users": 2448,
+        "retention_rate": 0.3686,
+        "delta_from_prev_milestone": -0.0077
+      },
+      {
+        "cohort_week": "2026-08-03",
+        "day_n": 10,
+        "eligible_users": 6641,
+        "retained_users": 2352,
+        "retention_rate": 0.3542,
+        "delta_from_prev_milestone": -0.0144
+      },
+      {
+        "cohort_week": "2026-08-03",
+        "day_n": 14,
+        "eligible_users": 6641,
+        "retained_users": 2292,
+        "retention_rate": 0.3451,
+        "delta_from_prev_milestone": -0.0091
+      },
+      {
+        "cohort_week": "2026-08-03",
+        "day_n": 21,
+        "eligible_users": 6641,
+        "retained_users": 2199,
+        "retention_rate": 0.3311,
+        "delta_from_prev_milestone": -0.014
+      },
+      {
+        "cohort_week": "2026-08-03",
+        "day_n": 30,
+        "eligible_users": 6641,
+        "retained_users": 2124,
+        "retention_rate": 0.3198,
+        "delta_from_prev_milestone": -0.0113
+      },
+      {
+        "cohort_week": "2026-08-10",
+        "day_n": 0,
+        "eligible_users": 6740,
+        "retained_users": 6740,
+        "retention_rate": 1.0,
+        "delta_from_prev_milestone": null
+      },
+      {
+        "cohort_week": "2026-08-10",
+        "day_n": 1,
+        "eligible_users": 6740,
+        "retained_users": 2963,
+        "retention_rate": 0.4396,
+        "delta_from_prev_milestone": -0.5604
+      },
+      {
+        "cohort_week": "2026-08-10",
+        "day_n": 2,
+        "eligible_users": 6740,
+        "retained_users": 2850,
+        "retention_rate": 0.4228,
+        "delta_from_prev_milestone": -0.0168
+      },
+      {
+        "cohort_week": "2026-08-10",
+        "day_n": 3,
+        "eligible_users": 6740,
+        "retained_users": 2533,
+        "retention_rate": 0.3758,
+        "delta_from_prev_milestone": -0.047
+      },
+      {
+        "cohort_week": "2026-08-10",
+        "day_n": 5,
+        "eligible_users": 6740,
+        "retained_users": 2548,
+        "retention_rate": 0.378,
+        "delta_from_prev_milestone": 0.0022
+      },
+      {
+        "cohort_week": "2026-08-10",
+        "day_n": 7,
+        "eligible_users": 6740,
+        "retained_users": 2453,
+        "retention_rate": 0.3639,
+        "delta_from_prev_milestone": -0.0141
+      },
+      {
+        "cohort_week": "2026-08-10",
+        "day_n": 10,
+        "eligible_users": 6740,
+        "retained_users": 2356,
+        "retention_rate": 0.3496,
+        "delta_from_prev_milestone": -0.0143
+      },
+      {
+        "cohort_week": "2026-08-10",
+        "day_n": 14,
+        "eligible_users": 6740,
+        "retained_users": 2249,
+        "retention_rate": 0.3337,
+        "delta_from_prev_milestone": -0.0159
+      },
+      {
+        "cohort_week": "2026-08-10",
+        "day_n": 21,
+        "eligible_users": 6740,
+        "retained_users": 2091,
+        "retention_rate": 0.3102,
+        "delta_from_prev_milestone": -0.0235
+      },
+      {
+        "cohort_week": "2026-08-10",
+        "day_n": 30,
+        "eligible_users": 6740,
+        "retained_users": 2082,
+        "retention_rate": 0.3089,
+        "delta_from_prev_milestone": -0.0013
+      },
+      {
+        "cohort_week": "2026-08-17",
+        "day_n": 0,
+        "eligible_users": 6600,
+        "retained_users": 6600,
+        "retention_rate": 1.0,
+        "delta_from_prev_milestone": null
+      },
+      {
+        "cohort_week": "2026-08-17",
+        "day_n": 1,
+        "eligible_users": 6600,
+        "retained_users": 3046,
+        "retention_rate": 0.4615,
+        "delta_from_prev_milestone": -0.5385
+      },
+      {
+        "cohort_week": "2026-08-17",
+        "day_n": 2,
+        "eligible_users": 6600,
+        "retained_users": 2820,
+        "retention_rate": 0.4273,
+        "delta_from_prev_milestone": -0.0342
+      },
+      {
+        "cohort_week": "2026-08-17",
+        "day_n": 3,
+        "eligible_users": 6600,
+        "retained_users": 2673,
+        "retention_rate": 0.405,
+        "delta_from_prev_milestone": -0.0223
+      },
+      {
+        "cohort_week": "2026-08-17",
+        "day_n": 5,
+        "eligible_users": 6600,
+        "retained_users": 2559,
+        "retention_rate": 0.3877,
+        "delta_from_prev_milestone": -0.0173
+      },
+      {
+        "cohort_week": "2026-08-17",
+        "day_n": 7,
+        "eligible_users": 6600,
+        "retained_users": 2515,
+        "retention_rate": 0.3811,
+        "delta_from_prev_milestone": -0.0066
+      },
+      {
+        "cohort_week": "2026-08-17",
+        "day_n": 10,
+        "eligible_users": 6600,
+        "retained_users": 2449,
+        "retention_rate": 0.3711,
+        "delta_from_prev_milestone": -0.01
+      },
+      {
+        "cohort_week": "2026-08-17",
+        "day_n": 14,
+        "eligible_users": 6600,
+        "retained_users": 2405,
+        "retention_rate": 0.3644,
+        "delta_from_prev_milestone": -0.0067
+      },
+      {
+        "cohort_week": "2026-08-17",
+        "day_n": 21,
+        "eligible_users": 6600,
+        "retained_users": 2228,
+        "retention_rate": 0.3376,
+        "delta_from_prev_milestone": -0.0268
+      },
+      {
+        "cohort_week": "2026-08-17",
+        "day_n": 30,
+        "eligible_users": 6600,
+        "retained_users": 2163,
+        "retention_rate": 0.3277,
+        "delta_from_prev_milestone": -0.0099
+      },
+      {
+        "cohort_week": "2026-08-24",
+        "day_n": 0,
+        "eligible_users": 6727,
+        "retained_users": 6727,
+        "retention_rate": 1.0,
+        "delta_from_prev_milestone": null
+      },
+      {
+        "cohort_week": "2026-08-24",
+        "day_n": 1,
+        "eligible_users": 6727,
+        "retained_users": 3052,
+        "retention_rate": 0.4537,
+        "delta_from_prev_milestone": -0.5463
+      },
+      {
+        "cohort_week": "2026-08-24",
+        "day_n": 2,
+        "eligible_users": 6727,
+        "retained_users": 2955,
+        "retention_rate": 0.4393,
+        "delta_from_prev_milestone": -0.0144
+      },
+      {
+        "cohort_week": "2026-08-24",
+        "day_n": 3,
+        "eligible_users": 6727,
+        "retained_users": 2636,
+        "retention_rate": 0.3919,
+        "delta_from_prev_milestone": -0.0474
+      },
+      {
+        "cohort_week": "2026-08-24",
+        "day_n": 5,
+        "eligible_users": 6727,
+        "retained_users": 2596,
+        "retention_rate": 0.3859,
+        "delta_from_prev_milestone": -0.006
+      },
+      {
+        "cohort_week": "2026-08-24",
+        "day_n": 7,
+        "eligible_users": 6727,
+        "retained_users": 2504,
+        "retention_rate": 0.3722,
+        "delta_from_prev_milestone": -0.0137
+      },
+      {
+        "cohort_week": "2026-08-24",
+        "day_n": 10,
+        "eligible_users": 6727,
+        "retained_users": 2383,
+        "retention_rate": 0.3542,
+        "delta_from_prev_milestone": -0.018
+      },
+      {
+        "cohort_week": "2026-08-24",
+        "day_n": 14,
+        "eligible_users": 6727,
+        "retained_users": 2266,
+        "retention_rate": 0.3369,
+        "delta_from_prev_milestone": -0.0173
+      },
+      {
+        "cohort_week": "2026-08-24",
+        "day_n": 21,
+        "eligible_users": 6727,
+        "retained_users": 2254,
+        "retention_rate": 0.3351,
+        "delta_from_prev_milestone": -0.0018
+      },
+      {
+        "cohort_week": "2026-08-24",
+        "day_n": 30,
+        "eligible_users": 6727,
+        "retained_users": 2154,
+        "retention_rate": 0.3202,
+        "delta_from_prev_milestone": -0.0149
+      },
+      {
+        "cohort_week": "2026-08-31",
+        "day_n": 0,
+        "eligible_users": 6681,
+        "retained_users": 6681,
+        "retention_rate": 1.0,
+        "delta_from_prev_milestone": null
+      },
+      {
+        "cohort_week": "2026-08-31",
+        "day_n": 1,
+        "eligible_users": 6681,
+        "retained_users": 3030,
+        "retention_rate": 0.4535,
+        "delta_from_prev_milestone": -0.5465
+      },
+      {
+        "cohort_week": "2026-08-31",
+        "day_n": 2,
+        "eligible_users": 6681,
+        "retained_users": 2861,
+        "retention_rate": 0.4282,
+        "delta_from_prev_milestone": -0.0253
+      },
+      {
+        "cohort_week": "2026-08-31",
+        "day_n": 3,
+        "eligible_users": 6681,
+        "retained_users": 2659,
+        "retention_rate": 0.398,
+        "delta_from_prev_milestone": -0.0302
+      },
+      {
+        "cohort_week": "2026-08-31",
+        "day_n": 5,
+        "eligible_users": 6681,
+        "retained_users": 2492,
+        "retention_rate": 0.373,
+        "delta_from_prev_milestone": -0.025
+      },
+      {
+        "cohort_week": "2026-08-31",
+        "day_n": 7,
+        "eligible_users": 6681,
+        "retained_users": 2453,
+        "retention_rate": 0.3672,
+        "delta_from_prev_milestone": -0.0058
+      },
+      {
+        "cohort_week": "2026-08-31",
+        "day_n": 10,
+        "eligible_users": 6681,
+        "retained_users": 2359,
+        "retention_rate": 0.3531,
+        "delta_from_prev_milestone": -0.0141
+      },
+      {
+        "cohort_week": "2026-08-31",
+        "day_n": 14,
+        "eligible_users": 6681,
+        "retained_users": 2302,
+        "retention_rate": 0.3446,
+        "delta_from_prev_milestone": -0.0085
+      },
+      {
+        "cohort_week": "2026-08-31",
+        "day_n": 21,
+        "eligible_users": 6681,
+        "retained_users": 2247,
+        "retention_rate": 0.3363,
+        "delta_from_prev_milestone": -0.0083
+      },
+      {
+        "cohort_week": "2026-08-31",
+        "day_n": 30,
+        "eligible_users": 6681,
+        "retained_users": 2090,
+        "retention_rate": 0.3128,
+        "delta_from_prev_milestone": -0.0235
+      },
+      {
+        "cohort_week": "2026-09-07",
+        "day_n": 0,
+        "eligible_users": 6572,
+        "retained_users": 6572,
+        "retention_rate": 1.0,
+        "delta_from_prev_milestone": null
+      },
+      {
+        "cohort_week": "2026-09-07",
+        "day_n": 1,
+        "eligible_users": 6572,
+        "retained_users": 2947,
+        "retention_rate": 0.4484,
+        "delta_from_prev_milestone": -0.5516
+      },
+      {
+        "cohort_week": "2026-09-07",
+        "day_n": 2,
+        "eligible_users": 6572,
+        "retained_users": 2802,
+        "retention_rate": 0.4264,
+        "delta_from_prev_milestone": -0.022
+      },
+      {
+        "cohort_week": "2026-09-07",
+        "day_n": 3,
+        "eligible_users": 6572,
+        "retained_users": 2587,
+        "retention_rate": 0.3936,
+        "delta_from_prev_milestone": -0.0328
+      },
+      {
+        "cohort_week": "2026-09-07",
+        "day_n": 5,
+        "eligible_users": 6572,
+        "retained_users": 2492,
+        "retention_rate": 0.3792,
+        "delta_from_prev_milestone": -0.0144
+      },
+      {
+        "cohort_week": "2026-09-07",
+        "day_n": 7,
+        "eligible_users": 6572,
+        "retained_users": 2423,
+        "retention_rate": 0.3687,
+        "delta_from_prev_milestone": -0.0105
+      },
+      {
+        "cohort_week": "2026-09-07",
+        "day_n": 10,
+        "eligible_users": 6572,
+        "retained_users": 2319,
+        "retention_rate": 0.3529,
+        "delta_from_prev_milestone": -0.0158
+      },
+      {
+        "cohort_week": "2026-09-07",
+        "day_n": 14,
+        "eligible_users": 6572,
+        "retained_users": 2281,
+        "retention_rate": 0.3471,
+        "delta_from_prev_milestone": -0.0058
+      },
+      {
+        "cohort_week": "2026-09-07",
+        "day_n": 21,
+        "eligible_users": 6572,
+        "retained_users": 2176,
+        "retention_rate": 0.3311,
+        "delta_from_prev_milestone": -0.016
+      },
+      {
+        "cohort_week": "2026-09-07",
+        "day_n": 30,
+        "eligible_users": 6572,
+        "retained_users": 2072,
+        "retention_rate": 0.3153,
+        "delta_from_prev_milestone": -0.0158
+      },
+      {
+        "cohort_week": "2026-09-14",
+        "day_n": 0,
+        "eligible_users": 6690,
+        "retained_users": 6690,
+        "retention_rate": 1.0,
+        "delta_from_prev_milestone": null
+      },
+      {
+        "cohort_week": "2026-09-14",
+        "day_n": 1,
+        "eligible_users": 6690,
+        "retained_users": 3024,
+        "retention_rate": 0.452,
+        "delta_from_prev_milestone": -0.548
+      },
+      {
+        "cohort_week": "2026-09-14",
+        "day_n": 2,
+        "eligible_users": 6690,
+        "retained_users": 2833,
+        "retention_rate": 0.4235,
+        "delta_from_prev_milestone": -0.0285
+      },
+      {
+        "cohort_week": "2026-09-14",
+        "day_n": 3,
+        "eligible_users": 6690,
+        "retained_users": 2611,
+        "retention_rate": 0.3903,
+        "delta_from_prev_milestone": -0.0332
+      },
+      {
+        "cohort_week": "2026-09-14",
+        "day_n": 5,
+        "eligible_users": 6690,
+        "retained_users": 2533,
+        "retention_rate": 0.3786,
+        "delta_from_prev_milestone": -0.0117
+      },
+      {
+        "cohort_week": "2026-09-14",
+        "day_n": 7,
+        "eligible_users": 6690,
+        "retained_users": 2435,
+        "retention_rate": 0.364,
+        "delta_from_prev_milestone": -0.0146
+      },
+      {
+        "cohort_week": "2026-09-14",
+        "day_n": 10,
+        "eligible_users": 6690,
+        "retained_users": 2351,
+        "retention_rate": 0.3514,
+        "delta_from_prev_milestone": -0.0126
+      },
+      {
+        "cohort_week": "2026-09-14",
+        "day_n": 14,
+        "eligible_users": 6690,
+        "retained_users": 2263,
+        "retention_rate": 0.3383,
+        "delta_from_prev_milestone": -0.0131
+      },
+      {
+        "cohort_week": "2026-09-14",
+        "day_n": 21,
+        "eligible_users": 6690,
+        "retained_users": 2194,
+        "retention_rate": 0.328,
+        "delta_from_prev_milestone": -0.0103
+      },
+      {
+        "cohort_week": "2026-09-14",
+        "day_n": 30,
+        "eligible_users": 6690,
+        "retained_users": 2111,
+        "retention_rate": 0.3155,
+        "delta_from_prev_milestone": -0.0125
+      },
+      {
+        "cohort_week": "2026-09-21",
+        "day_n": 0,
+        "eligible_users": 6732,
+        "retained_users": 6732,
+        "retention_rate": 1.0,
+        "delta_from_prev_milestone": null
+      },
+      {
+        "cohort_week": "2026-09-21",
+        "day_n": 1,
+        "eligible_users": 6732,
+        "retained_users": 2789,
+        "retention_rate": 0.4143,
+        "delta_from_prev_milestone": -0.5857
+      },
+      {
+        "cohort_week": "2026-09-21",
+        "day_n": 2,
+        "eligible_users": 6732,
+        "retained_users": 2640,
+        "retention_rate": 0.3922,
+        "delta_from_prev_milestone": -0.0221
+      },
+      {
+        "cohort_week": "2026-09-21",
+        "day_n": 3,
+        "eligible_users": 6732,
+        "retained_users": 2379,
+        "retention_rate": 0.3534,
+        "delta_from_prev_milestone": -0.0388
+      },
+      {
+        "cohort_week": "2026-09-21",
+        "day_n": 5,
+        "eligible_users": 6732,
+        "retained_users": 2274,
+        "retention_rate": 0.3378,
+        "delta_from_prev_milestone": -0.0156
+      },
+      {
+        "cohort_week": "2026-09-21",
+        "day_n": 7,
+        "eligible_users": 6732,
+        "retained_users": 2253,
+        "retention_rate": 0.3347,
+        "delta_from_prev_milestone": -0.0031
+      },
+      {
+        "cohort_week": "2026-09-21",
+        "day_n": 10,
+        "eligible_users": 6732,
+        "retained_users": 2160,
+        "retention_rate": 0.3209,
+        "delta_from_prev_milestone": -0.0138
+      },
+      {
+        "cohort_week": "2026-09-21",
+        "day_n": 14,
+        "eligible_users": 6732,
+        "retained_users": 2110,
+        "retention_rate": 0.3134,
+        "delta_from_prev_milestone": -0.0075
+      },
+      {
+        "cohort_week": "2026-09-21",
+        "day_n": 21,
+        "eligible_users": 6732,
+        "retained_users": 1992,
+        "retention_rate": 0.2959,
+        "delta_from_prev_milestone": -0.0175
+      },
+      {
+        "cohort_week": "2026-09-21",
+        "day_n": 30,
+        "eligible_users": 6732,
+        "retained_users": 1933,
+        "retention_rate": 0.2871,
+        "delta_from_prev_milestone": -0.0088
+      },
+      {
+        "cohort_week": "2026-09-28",
+        "day_n": 0,
+        "eligible_users": 6485,
+        "retained_users": 6485,
+        "retention_rate": 1.0,
+        "delta_from_prev_milestone": null
+      },
+      {
+        "cohort_week": "2026-09-28",
+        "day_n": 1,
+        "eligible_users": 6485,
+        "retained_users": 2728,
+        "retention_rate": 0.4207,
+        "delta_from_prev_milestone": -0.5793
+      },
+      {
+        "cohort_week": "2026-09-28",
+        "day_n": 2,
+        "eligible_users": 6485,
+        "retained_users": 2553,
+        "retention_rate": 0.3937,
+        "delta_from_prev_milestone": -0.027
+      },
+      {
+        "cohort_week": "2026-09-28",
+        "day_n": 3,
+        "eligible_users": 6485,
+        "retained_users": 2377,
+        "retention_rate": 0.3665,
+        "delta_from_prev_milestone": -0.0272
+      },
+      {
+        "cohort_week": "2026-09-28",
+        "day_n": 5,
+        "eligible_users": 6485,
+        "retained_users": 2238,
+        "retention_rate": 0.3451,
+        "delta_from_prev_milestone": -0.0214
+      },
+      {
+        "cohort_week": "2026-09-28",
+        "day_n": 7,
+        "eligible_users": 6485,
+        "retained_users": 2195,
+        "retention_rate": 0.3385,
+        "delta_from_prev_milestone": -0.0066
+      },
+      {
+        "cohort_week": "2026-09-28",
+        "day_n": 10,
+        "eligible_users": 6485,
+        "retained_users": 2099,
+        "retention_rate": 0.3237,
+        "delta_from_prev_milestone": -0.0148
+      },
+      {
+        "cohort_week": "2026-09-28",
+        "day_n": 14,
+        "eligible_users": 6485,
+        "retained_users": 2082,
+        "retention_rate": 0.321,
+        "delta_from_prev_milestone": -0.0027
+      },
+      {
+        "cohort_week": "2026-09-28",
+        "day_n": 21,
+        "eligible_users": 6485,
+        "retained_users": 1995,
+        "retention_rate": 0.3076,
+        "delta_from_prev_milestone": -0.0134
+      },
+      {
+        "cohort_week": "2026-09-28",
+        "day_n": 30,
+        "eligible_users": 6485,
+        "retained_users": 1873,
+        "retention_rate": 0.2888,
+        "delta_from_prev_milestone": -0.0188
+      },
+      {
+        "cohort_week": "2026-10-05",
+        "day_n": 0,
+        "eligible_users": 6733,
+        "retained_users": 6733,
+        "retention_rate": 1.0,
+        "delta_from_prev_milestone": null
+      },
+      {
+        "cohort_week": "2026-10-05",
+        "day_n": 1,
+        "eligible_users": 6733,
+        "retained_users": 2770,
+        "retention_rate": 0.4114,
+        "delta_from_prev_milestone": -0.5886
+      },
+      {
+        "cohort_week": "2026-10-05",
+        "day_n": 2,
+        "eligible_users": 6733,
+        "retained_users": 2696,
+        "retention_rate": 0.4004,
+        "delta_from_prev_milestone": -0.011
+      },
+      {
+        "cohort_week": "2026-10-05",
+        "day_n": 3,
+        "eligible_users": 6733,
+        "retained_users": 2408,
+        "retention_rate": 0.3576,
+        "delta_from_prev_milestone": -0.0428
+      },
+      {
+        "cohort_week": "2026-10-05",
+        "day_n": 5,
+        "eligible_users": 6733,
+        "retained_users": 2409,
+        "retention_rate": 0.3578,
+        "delta_from_prev_milestone": 0.0002
+      },
+      {
+        "cohort_week": "2026-10-05",
+        "day_n": 7,
+        "eligible_users": 6733,
+        "retained_users": 2260,
+        "retention_rate": 0.3357,
+        "delta_from_prev_milestone": -0.0221
+      },
+      {
+        "cohort_week": "2026-10-05",
+        "day_n": 10,
+        "eligible_users": 6733,
+        "retained_users": 2210,
+        "retention_rate": 0.3282,
+        "delta_from_prev_milestone": -0.0075
+      },
+      {
+        "cohort_week": "2026-10-05",
+        "day_n": 14,
+        "eligible_users": 6733,
+        "retained_users": 2142,
+        "retention_rate": 0.3181,
+        "delta_from_prev_milestone": -0.0101
+      },
+      {
+        "cohort_week": "2026-10-05",
+        "day_n": 21,
+        "eligible_users": 6733,
+        "retained_users": 2045,
+        "retention_rate": 0.3037,
+        "delta_from_prev_milestone": -0.0144
+      },
+      {
+        "cohort_week": "2026-10-05",
+        "day_n": 30,
+        "eligible_users": 6733,
+        "retained_users": 1978,
+        "retention_rate": 0.2938,
+        "delta_from_prev_milestone": -0.0099
+      },
+      {
+        "cohort_week": "2026-10-12",
+        "day_n": 0,
+        "eligible_users": 6769,
+        "retained_users": 6769,
+        "retention_rate": 1.0,
+        "delta_from_prev_milestone": null
+      },
+      {
+        "cohort_week": "2026-10-12",
+        "day_n": 1,
+        "eligible_users": 6769,
+        "retained_users": 2831,
+        "retention_rate": 0.4182,
+        "delta_from_prev_milestone": -0.5818
+      },
+      {
+        "cohort_week": "2026-10-12",
+        "day_n": 2,
+        "eligible_users": 6769,
+        "retained_users": 2628,
+        "retention_rate": 0.3882,
+        "delta_from_prev_milestone": -0.03
+      },
+      {
+        "cohort_week": "2026-10-12",
+        "day_n": 3,
+        "eligible_users": 6769,
+        "retained_users": 2459,
+        "retention_rate": 0.3633,
+        "delta_from_prev_milestone": -0.0249
+      },
+      {
+        "cohort_week": "2026-10-12",
+        "day_n": 5,
+        "eligible_users": 6769,
+        "retained_users": 2304,
+        "retention_rate": 0.3404,
+        "delta_from_prev_milestone": -0.0229
+      },
+      {
+        "cohort_week": "2026-10-12",
+        "day_n": 7,
+        "eligible_users": 6769,
+        "retained_users": 2252,
+        "retention_rate": 0.3327,
+        "delta_from_prev_milestone": -0.0077
+      },
+      {
+        "cohort_week": "2026-10-12",
+        "day_n": 10,
+        "eligible_users": 6769,
+        "retained_users": 2147,
+        "retention_rate": 0.3172,
+        "delta_from_prev_milestone": -0.0155
+      },
+      {
+        "cohort_week": "2026-10-12",
+        "day_n": 14,
+        "eligible_users": 6769,
+        "retained_users": 2088,
+        "retention_rate": 0.3085,
+        "delta_from_prev_milestone": -0.0087
+      },
+      {
+        "cohort_week": "2026-10-12",
+        "day_n": 21,
+        "eligible_users": 6769,
+        "retained_users": 2023,
+        "retention_rate": 0.2989,
+        "delta_from_prev_milestone": -0.0096
+      },
+      {
+        "cohort_week": "2026-10-12",
+        "day_n": 30,
+        "eligible_users": 6769,
+        "retained_users": 1940,
+        "retention_rate": 0.2866,
+        "delta_from_prev_milestone": -0.0123
+      },
+      {
+        "cohort_week": "2026-10-19",
+        "day_n": 0,
+        "eligible_users": 6766,
+        "retained_users": 6766,
+        "retention_rate": 1.0,
+        "delta_from_prev_milestone": null
+      },
+      {
+        "cohort_week": "2026-10-19",
+        "day_n": 1,
+        "eligible_users": 6766,
+        "retained_users": 2856,
+        "retention_rate": 0.4221,
+        "delta_from_prev_milestone": -0.5779
+      },
+      {
+        "cohort_week": "2026-10-19",
+        "day_n": 2,
+        "eligible_users": 6766,
+        "retained_users": 2684,
+        "retention_rate": 0.3967,
+        "delta_from_prev_milestone": -0.0254
+      },
+      {
+        "cohort_week": "2026-10-19",
+        "day_n": 3,
+        "eligible_users": 6766,
+        "retained_users": 2393,
+        "retention_rate": 0.3537,
+        "delta_from_prev_milestone": -0.043
+      },
+      {
+        "cohort_week": "2026-10-19",
+        "day_n": 5,
+        "eligible_users": 6766,
+        "retained_users": 2314,
+        "retention_rate": 0.342,
+        "delta_from_prev_milestone": -0.0117
+      },
+      {
+        "cohort_week": "2026-10-19",
+        "day_n": 7,
+        "eligible_users": 6766,
+        "retained_users": 2235,
+        "retention_rate": 0.3303,
+        "delta_from_prev_milestone": -0.0117
+      },
+      {
+        "cohort_week": "2026-10-19",
+        "day_n": 10,
+        "eligible_users": 6766,
+        "retained_users": 2234,
+        "retention_rate": 0.3302,
+        "delta_from_prev_milestone": -0.0001
+      },
+      {
+        "cohort_week": "2026-10-19",
+        "day_n": 14,
+        "eligible_users": 6766,
+        "retained_users": 2120,
+        "retention_rate": 0.3133,
+        "delta_from_prev_milestone": -0.0169
+      },
+      {
+        "cohort_week": "2026-10-19",
+        "day_n": 21,
+        "eligible_users": 6766,
+        "retained_users": 2039,
+        "retention_rate": 0.3014,
+        "delta_from_prev_milestone": -0.0119
+      },
+      {
+        "cohort_week": "2026-10-19",
+        "day_n": 30,
+        "eligible_users": 6766,
+        "retained_users": 1955,
+        "retention_rate": 0.2889,
+        "delta_from_prev_milestone": -0.0125
+      },
+      {
+        "cohort_week": "2026-10-26",
+        "day_n": 0,
+        "eligible_users": 6598,
+        "retained_users": 6598,
+        "retention_rate": 1.0,
+        "delta_from_prev_milestone": null
+      },
+      {
+        "cohort_week": "2026-10-26",
+        "day_n": 1,
+        "eligible_users": 6598,
+        "retained_users": 2730,
+        "retention_rate": 0.4138,
+        "delta_from_prev_milestone": -0.5862
+      },
+      {
+        "cohort_week": "2026-10-26",
+        "day_n": 2,
+        "eligible_users": 6598,
+        "retained_users": 2566,
+        "retention_rate": 0.3889,
+        "delta_from_prev_milestone": -0.0249
+      },
+      {
+        "cohort_week": "2026-10-26",
+        "day_n": 3,
+        "eligible_users": 6598,
+        "retained_users": 2316,
+        "retention_rate": 0.351,
+        "delta_from_prev_milestone": -0.0379
+      },
+      {
+        "cohort_week": "2026-10-26",
+        "day_n": 5,
+        "eligible_users": 6598,
+        "retained_users": 2190,
+        "retention_rate": 0.3319,
+        "delta_from_prev_milestone": -0.0191
+      },
+      {
+        "cohort_week": "2026-10-26",
+        "day_n": 7,
+        "eligible_users": 6598,
+        "retained_users": 2157,
+        "retention_rate": 0.3269,
+        "delta_from_prev_milestone": -0.005
+      },
+      {
+        "cohort_week": "2026-10-26",
+        "day_n": 10,
+        "eligible_users": 6598,
+        "retained_users": 2083,
+        "retention_rate": 0.3157,
+        "delta_from_prev_milestone": -0.0112
+      },
+      {
+        "cohort_week": "2026-10-26",
+        "day_n": 14,
+        "eligible_users": 6598,
+        "retained_users": 2050,
+        "retention_rate": 0.3107,
+        "delta_from_prev_milestone": -0.005
+      },
+      {
+        "cohort_week": "2026-10-26",
+        "day_n": 21,
+        "eligible_users": 6598,
+        "retained_users": 1966,
+        "retention_rate": 0.298,
+        "delta_from_prev_milestone": -0.0127
+      },
+      {
+        "cohort_week": "2026-10-26",
+        "day_n": 30,
+        "eligible_users": 5680,
+        "retained_users": 1600,
+        "retention_rate": 0.2817,
+        "delta_from_prev_milestone": -0.0163
+      },
+      {
+        "cohort_week": "2026-11-02",
+        "day_n": 0,
+        "eligible_users": 6612,
+        "retained_users": 6612,
+        "retention_rate": 1.0,
+        "delta_from_prev_milestone": null
+      },
+      {
+        "cohort_week": "2026-11-02",
+        "day_n": 1,
+        "eligible_users": 6612,
+        "retained_users": 2713,
+        "retention_rate": 0.4103,
+        "delta_from_prev_milestone": -0.5897
+      },
+      {
+        "cohort_week": "2026-11-02",
+        "day_n": 2,
+        "eligible_users": 6612,
+        "retained_users": 2538,
+        "retention_rate": 0.3838,
+        "delta_from_prev_milestone": -0.0265
+      },
+      {
+        "cohort_week": "2026-11-02",
+        "day_n": 3,
+        "eligible_users": 6612,
+        "retained_users": 2366,
+        "retention_rate": 0.3578,
+        "delta_from_prev_milestone": -0.026
+      },
+      {
+        "cohort_week": "2026-11-02",
+        "day_n": 5,
+        "eligible_users": 6612,
+        "retained_users": 2254,
+        "retention_rate": 0.3409,
+        "delta_from_prev_milestone": -0.0169
+      },
+      {
+        "cohort_week": "2026-11-02",
+        "day_n": 7,
+        "eligible_users": 6612,
+        "retained_users": 2190,
+        "retention_rate": 0.3312,
+        "delta_from_prev_milestone": -0.0097
+      },
+      {
+        "cohort_week": "2026-11-02",
+        "day_n": 10,
+        "eligible_users": 6612,
+        "retained_users": 2117,
+        "retention_rate": 0.3202,
+        "delta_from_prev_milestone": -0.011
+      },
+      {
+        "cohort_week": "2026-11-02",
+        "day_n": 14,
+        "eligible_users": 6612,
+        "retained_users": 2028,
+        "retention_rate": 0.3067,
+        "delta_from_prev_milestone": -0.0135
+      },
+      {
+        "cohort_week": "2026-11-02",
+        "day_n": 21,
+        "eligible_users": 6612,
+        "retained_users": 1937,
+        "retention_rate": 0.293,
+        "delta_from_prev_milestone": -0.0137
+      },
+      {
+        "cohort_week": "2026-11-09",
+        "day_n": 0,
+        "eligible_users": 6654,
+        "retained_users": 6654,
+        "retention_rate": 1.0,
+        "delta_from_prev_milestone": null
+      },
+      {
+        "cohort_week": "2026-11-09",
+        "day_n": 1,
+        "eligible_users": 6654,
+        "retained_users": 2796,
+        "retention_rate": 0.4202,
+        "delta_from_prev_milestone": -0.5798
+      },
+      {
+        "cohort_week": "2026-11-09",
+        "day_n": 2,
+        "eligible_users": 6654,
+        "retained_users": 2627,
+        "retention_rate": 0.3948,
+        "delta_from_prev_milestone": -0.0254
+      },
+      {
+        "cohort_week": "2026-11-09",
+        "day_n": 3,
+        "eligible_users": 6654,
+        "retained_users": 2370,
+        "retention_rate": 0.3562,
+        "delta_from_prev_milestone": -0.0386
+      },
+      {
+        "cohort_week": "2026-11-09",
+        "day_n": 5,
+        "eligible_users": 6654,
+        "retained_users": 2348,
+        "retention_rate": 0.3529,
+        "delta_from_prev_milestone": -0.0033
+      },
+      {
+        "cohort_week": "2026-11-09",
+        "day_n": 7,
+        "eligible_users": 6654,
+        "retained_users": 2283,
+        "retention_rate": 0.3431,
+        "delta_from_prev_milestone": -0.0098
+      },
+      {
+        "cohort_week": "2026-11-09",
+        "day_n": 10,
+        "eligible_users": 6654,
+        "retained_users": 2210,
+        "retention_rate": 0.3321,
+        "delta_from_prev_milestone": -0.011
+      },
+      {
+        "cohort_week": "2026-11-09",
+        "day_n": 14,
+        "eligible_users": 6654,
+        "retained_users": 2112,
+        "retention_rate": 0.3174,
+        "delta_from_prev_milestone": -0.0147
+      },
+      {
+        "cohort_week": "2026-11-09",
+        "day_n": 21,
+        "eligible_users": 931,
+        "retained_users": 296,
+        "retention_rate": 0.3179,
+        "delta_from_prev_milestone": 0.0005
+      }
+    ]
+  },
+  "aha_moments": {
+    "mature_activated_users": 49754,
+    "candidates": [
+      {
+        "behavior_key": "invited_teammate_early",
+        "label": "Invited Teammate (<=5d)",
+        "activated_users_exposed": 11049,
+        "reach_among_activated": 0.2221,
+        "d7_rate_with": 0.8721,
+        "d7_rate_without": 0.5267,
+        "d7_abs_lift": 0.3454,
+        "d30_rate_with": 0.8234,
+        "d30_rate_without": 0.4339,
+        "d30_abs_lift": 0.3896,
+        "d30_ci_low": 0.3809,
+        "d30_ci_high": 0.3982,
+        "d30_risk_ratio": 1.9,
+        "d30_p_value": 0.0,
+        "upg_rate_with": 0.4962,
+        "upg_rate_without": 0.1406,
+        "upg_risk_ratio": 3.53,
+        "cmh_d30_odds_ratio": 5.72,
+        "cmh_d30_p_value": 0.0
+      },
+      {
+        "behavior_key": "connected_integration_early",
+        "label": "Connected Integration (<=5d)",
+        "activated_users_exposed": 12175,
+        "reach_among_activated": 0.2447,
+        "d7_rate_with": 0.8448,
+        "d7_rate_without": 0.5252,
+        "d7_abs_lift": 0.3197,
+        "d30_rate_with": 0.7889,
+        "d30_rate_without": 0.4334,
+        "d30_abs_lift": 0.3555,
+        "d30_ci_low": 0.3467,
+        "d30_ci_high": 0.3643,
+        "d30_risk_ratio": 1.82,
+        "d30_p_value": 0.0,
+        "upg_rate_with": 0.4448,
+        "upg_rate_without": 0.1466,
+        "upg_risk_ratio": 3.03,
+        "cmh_d30_odds_ratio": 4.69,
+        "cmh_d30_p_value": 0.0
+      },
+      {
+        "behavior_key": "aha_collab_or_integ",
+        "label": "Teammate OR Integration (Aha!)",
+        "activated_users_exposed": 19327,
+        "reach_among_activated": 0.3885,
+        "d7_rate_with": 0.8392,
+        "d7_rate_without": 0.4536,
+        "d7_abs_lift": 0.3857,
+        "d30_rate_with": 0.7809,
+        "d30_rate_without": 0.3549,
+        "d30_abs_lift": 0.426,
+        "d30_ci_low": 0.418,
+        "d30_ci_high": 0.4339,
+        "d30_risk_ratio": 2.2,
+        "d30_p_value": 0.0,
+        "upg_rate_with": 0.4327,
+        "upg_rate_without": 0.0842,
+        "upg_risk_ratio": 5.14,
+        "cmh_d30_odds_ratio": 6.12,
+        "cmh_d30_p_value": 0.0
+      },
+      {
+        "behavior_key": "aha_collab_and_integ",
+        "label": "Teammate AND Integration",
+        "activated_users_exposed": 3897,
+        "reach_among_activated": 0.0783,
+        "d7_rate_with": 0.95,
+        "d7_rate_without": 0.5739,
+        "d7_abs_lift": 0.376,
+        "d30_rate_with": 0.9266,
+        "d30_rate_without": 0.4859,
+        "d30_abs_lift": 0.4408,
+        "d30_ci_low": 0.4314,
+        "d30_ci_high": 0.4501,
+        "d30_risk_ratio": 1.91,
+        "d30_p_value": 0.0,
+        "upg_rate_with": 0.6508,
+        "upg_rate_without": 0.1829,
+        "upg_risk_ratio": 3.56,
+        "cmh_d30_odds_ratio": 12.22,
+        "cmh_d30_p_value": 0.0
+      },
+      {
+        "behavior_key": "used_template_early",
+        "label": "Used Starter Template (<=72h)",
+        "activated_users_exposed": 16893,
+        "reach_among_activated": 0.3395,
+        "d7_rate_with": 0.7445,
+        "d7_rate_without": 0.5309,
+        "d7_abs_lift": 0.2136,
+        "d30_rate_with": 0.6663,
+        "d30_rate_without": 0.4454,
+        "d30_abs_lift": 0.221,
+        "d30_ci_low": 0.212,
+        "d30_ci_high": 0.2299,
+        "d30_risk_ratio": 1.5,
+        "d30_p_value": 0.0,
+        "upg_rate_with": 0.3397,
+        "upg_rate_without": 0.1578,
+        "upg_risk_ratio": 2.15,
+        "cmh_d30_odds_ratio": 2.42,
+        "cmh_d30_p_value": 0.0
+      },
+      {
+        "behavior_key": "repeat_core_72h",
+        "label": "2+ Core Actions (<=72h)",
+        "activated_users_exposed": 25926,
+        "reach_among_activated": 0.5211,
+        "d7_rate_with": 0.7389,
+        "d7_rate_without": 0.456,
+        "d7_abs_lift": 0.2829,
+        "d30_rate_with": 0.6589,
+        "d30_rate_without": 0.3696,
+        "d30_abs_lift": 0.2893,
+        "d30_ci_low": 0.2808,
+        "d30_ci_high": 0.2977,
+        "d30_risk_ratio": 1.78,
+        "d30_p_value": 0.0,
+        "upg_rate_with": 0.3484,
+        "upg_rate_without": 0.0794,
+        "upg_risk_ratio": 4.39,
+        "cmh_d30_odds_ratio": 3.11,
+        "cmh_d30_p_value": 0.0
+      }
+    ],
+    "aha_by_platform": [
+      {
+        "platform": "android_app",
+        "d30_with_aha": 0.7497,
+        "d30_without_aha": 0.3441,
+        "upg_with_aha": 0.448,
+        "upg_without_aha": 0.0847
+      },
+      {
+        "platform": "ios_app",
+        "d30_with_aha": 0.7718,
+        "d30_without_aha": 0.3338,
+        "upg_with_aha": 0.4515,
+        "upg_without_aha": 0.0795
+      },
+      {
+        "platform": "mobile_web",
+        "d30_with_aha": 0.683,
+        "d30_without_aha": 0.2563,
+        "upg_with_aha": 0.3376,
+        "upg_without_aha": 0.0528
+      },
+      {
+        "platform": "web_desktop",
+        "d30_with_aha": 0.7975,
+        "d30_without_aha": 0.3891,
+        "upg_with_aha": 0.4392,
+        "upg_without_aha": 0.0939
+      }
+    ]
+  },
+  "mix_shift": {
+    "early_period": "2026-08-03 to 2026-09-07",
+    "late_period": "2026-09-21 to 2026-10-26",
+    "blended_d7_early": 0.3703,
+    "blended_d7_late": 0.3331,
+    "total_d7_change_pp": -3.72,
+    "mix_effect_pp": -3.23,
+    "rate_effect_pp": -0.49,
+    "mix_share_of_drop_pct": 86.9,
+    "social_ads_share_early": 0.1614,
+    "social_ads_share_late": 0.3607,
+    "weekly_series": [
+      {
+        "cohort_week": "2026-08-03",
+        "signups": 6641,
+        "social_ads_share": 0.158,
+        "mobile_friction_share": 0.3129,
+        "blended_d7_retention": 0.3686
+      },
+      {
+        "cohort_week": "2026-08-10",
+        "signups": 6740,
+        "social_ads_share": 0.1682,
+        "mobile_friction_share": 0.3246,
+        "blended_d7_retention": 0.3639
+      },
+      {
+        "cohort_week": "2026-08-17",
+        "signups": 6600,
+        "social_ads_share": 0.1574,
+        "mobile_friction_share": 0.3189,
+        "blended_d7_retention": 0.3811
+      },
+      {
+        "cohort_week": "2026-08-24",
+        "signups": 6727,
+        "social_ads_share": 0.1597,
+        "mobile_friction_share": 0.3275,
+        "blended_d7_retention": 0.3722
+      },
+      {
+        "cohort_week": "2026-08-31",
+        "signups": 6681,
+        "social_ads_share": 0.1666,
+        "mobile_friction_share": 0.3179,
+        "blended_d7_retention": 0.3672
+      },
+      {
+        "cohort_week": "2026-09-07",
+        "signups": 6572,
+        "social_ads_share": 0.1586,
+        "mobile_friction_share": 0.3065,
+        "blended_d7_retention": 0.3687
+      },
+      {
+        "cohort_week": "2026-09-14",
+        "signups": 6690,
+        "social_ads_share": 0.1581,
+        "mobile_friction_share": 0.3151,
+        "blended_d7_retention": 0.364
+      },
+      {
+        "cohort_week": "2026-09-21",
+        "signups": 6732,
+        "social_ads_share": 0.3581,
+        "mobile_friction_share": 0.3892,
+        "blended_d7_retention": 0.3347
+      },
+      {
+        "cohort_week": "2026-09-28",
+        "signups": 6485,
+        "social_ads_share": 0.3639,
+        "mobile_friction_share": 0.4093,
+        "blended_d7_retention": 0.3385
+      },
+      {
+        "cohort_week": "2026-10-05",
+        "signups": 6733,
+        "social_ads_share": 0.3529,
+        "mobile_friction_share": 0.3939,
+        "blended_d7_retention": 0.3357
+      },
+      {
+        "cohort_week": "2026-10-12",
+        "signups": 6769,
+        "social_ads_share": 0.3509,
+        "mobile_friction_share": 0.3903,
+        "blended_d7_retention": 0.3327
+      },
+      {
+        "cohort_week": "2026-10-19",
+        "signups": 6766,
+        "social_ads_share": 0.3707,
+        "mobile_friction_share": 0.4004,
+        "blended_d7_retention": 0.3303
+      },
+      {
+        "cohort_week": "2026-10-26",
+        "signups": 6598,
+        "social_ads_share": 0.368,
+        "mobile_friction_share": 0.4106,
+        "blended_d7_retention": 0.3269
+      },
+      {
+        "cohort_week": "2026-11-02",
+        "signups": 6612,
+        "social_ads_share": 0.3527,
+        "mobile_friction_share": 0.391,
+        "blended_d7_retention": 0.3312
+      },
+      {
+        "cohort_week": "2026-11-09",
+        "signups": 6654,
+        "social_ads_share": 0.3494,
+        "mobile_friction_share": 0.3901,
+        "blended_d7_retention": 0.3431
+      }
+    ]
+  },
+  "leakage_and_experiments": {
+    "total_leaked_mrr_usd": 188670.65,
+    "total_leaked_arr_usd": 2264047.78,
+    "total_recoverable_activations_at_parity": 14221.1,
+    "leakage_by_platform": [
+      {
+        "platform": "mobile_web",
+        "signups": 24593,
+        "dropped_at_activation": 16703,
+        "recoverable_activations_at_parity": 9372.1,
+        "recoverable_upgrades_at_parity": 1126.2,
+        "leaked_mrr_usd": 100927.14,
+        "leaked_arr_usd": 1211125.72
+      },
+      {
+        "platform": "android_app",
+        "signups": 11404,
+        "dropped_at_activation": 6451,
+        "recoverable_activations_at_parity": 3128.3,
+        "recoverable_upgrades_at_parity": 634.6,
+        "leaked_mrr_usd": 56458.49,
+        "leaked_arr_usd": 677501.85
+      },
+      {
+        "platform": "ios_app",
+        "signups": 13587,
+        "dropped_at_activation": 5572,
+        "recoverable_activations_at_parity": 1720.7,
+        "recoverable_upgrades_at_parity": 354.0,
+        "leaked_mrr_usd": 31285.02,
+        "leaked_arr_usd": 375420.21
+      },
+      {
+        "platform": "web_desktop",
+        "signups": 50416,
+        "dropped_at_activation": 13620,
+        "recoverable_activations_at_parity": 0.0,
+        "recoverable_upgrades_at_parity": 0.0,
+        "leaked_mrr_usd": 0.0,
+        "leaked_arr_usd": 0.0
+      }
+    ],
+    "top_leakage_cells": [
+      {
+        "channel": "social_ads",
+        "platform": "mobile_web",
+        "signups": 12185,
+        "activated_users": 3380,
+        "dropped_at_activation": 8805,
+        "core_users": 1903,
+        "upgraded_users": 369,
+        "actual_mrr_usd": 27771.0,
+        "activation_rate": 0.2774,
+        "desktop_benchmark_act_rate": 0.664,
+        "recoverable_activations_at_parity": 4710.8,
+        "recoverable_upgrades_at_parity": 514.3,
+        "leaked_mrr_usd": 38704.93,
+        "leaked_arr_usd": 464459.18
+      },
+      {
+        "channel": "paid_search",
+        "platform": "mobile_web",
+        "signups": 4308,
+        "activated_users": 1507,
+        "dropped_at_activation": 2801,
+        "core_users": 849,
+        "upgraded_users": 186,
+        "actual_mrr_usd": 18514.0,
+        "activation_rate": 0.3498,
+        "desktop_benchmark_act_rate": 0.73,
+        "recoverable_activations_at_parity": 1637.9,
+        "recoverable_upgrades_at_parity": 202.2,
+        "leaked_mrr_usd": 20122.76,
+        "leaked_arr_usd": 241473.11
+      },
+      {
+        "channel": "organic_search",
+        "platform": "mobile_web",
+        "signups": 4582,
+        "activated_users": 1590,
+        "dropped_at_activation": 2992,
+        "core_users": 925,
+        "upgraded_users": 186,
+        "actual_mrr_usd": 18294.0,
+        "activation_rate": 0.347,
+        "desktop_benchmark_act_rate": 0.7222,
+        "recoverable_activations_at_parity": 1719.0,
+        "recoverable_upgrades_at_parity": 201.1,
+        "leaked_mrr_usd": 19777.9,
+        "leaked_arr_usd": 237334.75
+      },
+      {
+        "channel": "social_ads",
+        "platform": "android_app",
+        "signups": 4787,
+        "activated_users": 1798,
+        "dropped_at_activation": 2989,
+        "core_users": 1198,
+        "upgraded_users": 316,
+        "actual_mrr_usd": 23594.0,
+        "activation_rate": 0.3756,
+        "desktop_benchmark_act_rate": 0.664,
+        "recoverable_activations_at_parity": 1380.5,
+        "recoverable_upgrades_at_parity": 242.6,
+        "leaked_mrr_usd": 18115.92,
+        "leaked_arr_usd": 217391.09
+      },
+      {
+        "channel": "referral",
+        "platform": "mobile_web",
+        "signups": 2425,
+        "activated_users": 1040,
+        "dropped_at_activation": 1385,
+        "core_users": 595,
+        "upgraded_users": 170,
+        "actual_mrr_usd": 18490.0,
+        "activation_rate": 0.4289,
+        "desktop_benchmark_act_rate": 0.7904,
+        "recoverable_activations_at_parity": 876.8,
+        "recoverable_upgrades_at_parity": 143.3,
+        "leaked_mrr_usd": 15588.43,
+        "leaked_arr_usd": 187061.2
+      },
+      {
+        "channel": "paid_search",
+        "platform": "android_app",
+        "signups": 2186,
+        "activated_users": 940,
+        "dropped_at_activation": 1246,
+        "core_users": 662,
+        "upgraded_users": 194,
+        "actual_mrr_usd": 18696.0,
+        "activation_rate": 0.43,
+        "desktop_benchmark_act_rate": 0.73,
+        "recoverable_activations_at_parity": 655.8,
+        "recoverable_upgrades_at_parity": 135.4,
+        "leaked_mrr_usd": 13044.15,
+        "leaked_arr_usd": 156529.81
+      },
+      {
+        "channel": "organic_search",
+        "platform": "android_app",
+        "signups": 2347,
+        "activated_users": 1105,
+        "dropped_at_activation": 1242,
+        "core_users": 766,
+        "upgraded_users": 235,
+        "actual_mrr_usd": 21565.0,
+        "activation_rate": 0.4708,
+        "desktop_benchmark_act_rate": 0.7222,
+        "recoverable_activations_at_parity": 589.9,
+        "recoverable_upgrades_at_parity": 125.5,
+        "leaked_mrr_usd": 11512.92,
+        "leaked_arr_usd": 138154.99
+      },
+      {
+        "channel": "referral",
+        "platform": "android_app",
+        "signups": 1476,
+        "activated_users": 825,
+        "dropped_at_activation": 651,
+        "core_users": 564,
+        "upgraded_users": 224,
+        "actual_mrr_usd": 22686.0,
+        "activation_rate": 0.5589,
+        "desktop_benchmark_act_rate": 0.7904,
+        "recoverable_activations_at_parity": 341.7,
+        "recoverable_upgrades_at_parity": 92.8,
+        "leaked_mrr_usd": 9395.5,
+        "leaked_arr_usd": 112745.98
+      }
+    ],
+    "experiments": [
+      {
+        "rank": 1,
+        "id": "EXP-01",
+        "name": "Mobile Onboarding Progressive Flow (mobile_web & android_app)",
+        "target_segment": "mobile_web + android_app signups",
+        "target_volume_105d": 35997,
+        "baseline_metric_name": "Signup -> Activation Rate",
+        "baseline_rate": 0.3568,
+        "target_lift_pp": 10.0,
+        "expected_arr_impact_usd": 661019.65,
+        "reach_score": 9,
+        "impact_score": 9,
+        "confidence_score": 9,
+        "effort_weeks": 3,
+        "rice_score": 24.3,
+        "ab_mde_pp": 8.0,
+        "ab_n_per_arm": 586,
+        "ab_estimated_days": 4
+      },
+      {
+        "rank": 2,
+        "id": "EXP-02",
+        "name": "First-Session 'Aha!' Launchpad (1-Click Invite + Integration Wizard)",
+        "target_segment": "All newly activated users",
+        "target_volume_105d": 57654,
+        "baseline_metric_name": "Aha! Completion (Invite or Integration <=5d)",
+        "baseline_rate": 0.3885,
+        "target_lift_pp": 8.5,
+        "expected_arr_impact_usd": 2081198.05,
+        "reach_score": 10,
+        "impact_score": 8,
+        "confidence_score": 8,
+        "effort_weeks": 3,
+        "rice_score": 21.3,
+        "ab_mde_pp": 4.0,
+        "ab_n_per_arm": 2370,
+        "ab_estimated_days": 9
+      },
+      {
+        "rank": 3,
+        "id": "EXP-03",
+        "name": "Social Ads Mobile Landing -> Deep-Link App / Lite Workspace",
+        "target_segment": "social_ads mobile_web traffic",
+        "target_volume_105d": 12185,
+        "baseline_metric_name": "Signup -> Activation Rate",
+        "baseline_rate": 0.2774,
+        "target_lift_pp": 7.0,
+        "expected_arr_impact_usd": 251187.47,
+        "reach_score": 7,
+        "impact_score": 6,
+        "confidence_score": 7,
+        "effort_weeks": 2,
+        "rice_score": 14.7,
+        "ab_mde_pp": 6.0,
+        "ab_n_per_arm": 932,
+        "ab_estimated_days": 10
+      },
+      {
+        "rank": 4,
+        "id": "EXP-04",
+        "name": "Day-3 Lifecycle Nudge for Single-Player Core Users",
+        "target_segment": "Activated core_action users without Aha! by Day 3",
+        "target_volume_105d": 24681,
+        "baseline_metric_name": "D30 Retention Rate",
+        "baseline_rate": 0.3549,
+        "target_lift_pp": 3.0,
+        "expected_arr_impact_usd": 874103.18,
+        "reach_score": 7,
+        "impact_score": 5,
+        "confidence_score": 6,
+        "effort_weeks": 2,
+        "rice_score": 10.5,
+        "ab_mde_pp": 3.0,
+        "ab_n_per_arm": 4065,
+        "ab_estimated_days": 14
+      }
+    ]
+  }
+}
